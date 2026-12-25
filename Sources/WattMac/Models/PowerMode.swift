@@ -5,9 +5,9 @@ enum PowerMode: Int, CaseIterable, Sendable {
 
     var title: String {
         switch self {
-        case .automatic: "자동"
-        case .low: "저전력"
-        case .high: "고성능"
+        case .automatic: String(localized: "자동", bundle: .wattMac)
+        case .low: String(localized: "저전력", bundle: .wattMac)
+        case .high: String(localized: "고성능", bundle: .wattMac)
         }
     }
 

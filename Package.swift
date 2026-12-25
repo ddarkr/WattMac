@@ -3,9 +3,11 @@ import PackageDescription
 
 let package = Package(
     name: "WattMac",
+    defaultLocalization: "en",
     platforms: [.macOS(.v14)],
     targets: [
-        .executableTarget(name: "WattMac"),
-        .testTarget(name: "WattMacTests", dependencies: ["WattMac"])
+        .executableTarget(name: "WattMac", plugins: [.plugin(name: "CompileCatalog")]),
+        .testTarget(name: "WattMacTests", dependencies: ["WattMac"]),
+        .plugin(name: "CompileCatalog", capability: .buildTool())
     ]
 )

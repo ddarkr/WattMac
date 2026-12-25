@@ -1,10 +1,16 @@
 import SwiftUI
 
 struct DashboardView: View {
-    private enum Page: String, CaseIterable {
-        case overview = "개요"
-        case flow = "전력 흐름"
-        case details = "상세 정보"
+    private enum Page: CaseIterable {
+        case overview, flow, details
+
+        var title: String {
+            switch self {
+            case .overview: String(localized: "개요", bundle: .wattMac)
+            case .flow: String(localized: "전력 흐름", bundle: .wattMac)
+            case .details: String(localized: "상세 정보", bundle: .wattMac)
+            }
+        }
     }
 
     @ObservedObject var model: MonitorController
@@ -85,7 +91,7 @@ struct DashboardView: View {
         HStack(spacing: tabSpacing) {
             ForEach(Page.allCases, id: \.self) { tab in
                 Button { page = tab } label: {
-                    Text(tab.rawValue)
+                    Text(tab.title)
                         .fontWeight(page == tab ? .semibold : .medium)
                         .foregroundStyle(page == tab ? Color.primary : Ink.muted)
                         .frame(width: tabWidth, height: 28)

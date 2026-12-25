@@ -114,11 +114,13 @@ actor History {
 
     func export(to url: URL) throws {
         guard url.standardizedFileURL != database.url.standardizedFileURL else {
-            throw HistoryError(message: "이력 파일과 다른 위치에 CSV를 저장해 주세요.")
+            throw HistoryError(message: String(localized: "이력 파일과 다른 위치에 CSV를 저장해 주세요.", bundle: .wattMac))
         }
         let temporary = url.deletingLastPathComponent().appending(path: UUID().uuidString)
         guard FileManager.default.createFile(atPath: temporary.path, contents: nil) else {
-            throw HistoryError(message: "CSV 파일을 만들 수 없습니다. 저장 위치를 확인해 주세요.")
+            throw HistoryError(message: String(
+                localized: "CSV 파일을 만들 수 없습니다. 저장 위치를 확인해 주세요.", bundle: .wattMac
+            ))
         }
         defer { try? FileManager.default.removeItem(at: temporary) }
         let file = try FileHandle(forWritingTo: temporary)
@@ -246,7 +248,7 @@ private final class HistoryDatabase {
         guard sqlite3_open(url.path, &connection) == SQLITE_OK, let connection else {
             let reason = String(cString: sqlite3_errmsg(connection))
             sqlite3_close(connection)
-            throw HistoryError(message: "전력 이력을 열 수 없습니다: \(reason)")
+            throw HistoryError(message: String(localized: "전력 이력을 열 수 없습니다: \(reason)", bundle: .wattMac))
         }
         handle = connection
         sqlite3_busy_timeout(handle, 3000)
@@ -265,14 +267,17 @@ private final class HistoryDatabase {
 
     private func check(_ status: Int32) throws {
         guard status == SQLITE_OK else {
-            throw HistoryError(message: "전력 이력 처리 오류: \(String(cString: sqlite3_errmsg(handle)))")
+            let reason = String(cString: sqlite3_errmsg(handle))
+            throw HistoryError(message: String(localized: "전력 이력 처리 오류: \(reason)", bundle: .wattMac))
         }
     }
 
     func run(_ sql: String, _ values: [Double?] = [], row: (OpaquePointer) throws -> Bool = { _ in true }) throws {
         var statement: OpaquePointer?
         try check(sqlite3_prepare_v2(handle, sql, -1, &statement, nil))
-        guard let statement else { throw HistoryError(message: "전력 이력 쿼리가 비어 있습니다.") }
+        guard let statement else {
+            throw HistoryError(message: String(localized: "전력 이력 쿼리가 비어 있습니다.", bundle: .wattMac))
+        }
         defer { sqlite3_finalize(statement) }
         for (offset, value) in values.enumerated() {
             if let value, value.isFinite {

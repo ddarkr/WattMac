@@ -7,9 +7,10 @@ struct HorizontalFlow: View {
     var body: some View {
         VStack(spacing: 12) {
             HStack {
-                Text("전력 공급")
+                Text(String(localized: "전력 공급", bundle: .wattMac))
                 Spacer()
-                Text("소비 전력 구성").frame(width: 198, alignment: .leading)
+                Text(String(localized: "소비 전력 구성", bundle: .wattMac))
+                    .frame(width: 198, alignment: .leading)
             }
             .font(.headline)
             .foregroundStyle(Ink.muted)
@@ -18,7 +19,7 @@ struct HorizontalFlow: View {
                     source(flow.adapter)
                     source(flow.battery)
                 }
-                .frame(width: 132, alignment: .leading)
+                .frame(width: 168, alignment: .leading)
                 streams(message: flow.inputMessage, incoming: true)
                 VStack(spacing: 12) {
                     Image(systemName: flow.mac.symbol)
@@ -26,7 +27,7 @@ struct HorizontalFlow: View {
                         .foregroundStyle(Ink.use)
                     Text(flow.mac.title).font(.title3.bold())
                     flow.mac.amount(size: 48, unit: 24).flowDescription(flow.mac)
-                    Text(status).font(.callout).foregroundStyle(Ink.muted)
+                    Text(status).font(.callout).foregroundStyle(Ink.muted).multilineTextAlignment(.center)
                 }
                 .frame(width: 182)
                 streams(message: flow.outputMessage, incoming: false)

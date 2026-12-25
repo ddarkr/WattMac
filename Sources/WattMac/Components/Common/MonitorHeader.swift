@@ -12,7 +12,7 @@ struct MonitorHeader: View {
                 HStack(spacing: 5) {
                     Image(nsImage: model.applicationIcon)
                         .resizable().frame(width: 24, height: 24).accessibilityHidden(true)
-                    Text("WattMac").font(.title3.bold()).accessibilityAddTraits(.isHeader)
+                    Text(verbatim: "WattMac").font(.title3.bold()).accessibilityAddTraits(.isHeader)
                 }
                 Spacer()
                 if !compact {
@@ -22,14 +22,15 @@ struct MonitorHeader: View {
                 if !compact {
                     Divider().overlay(Ink.rule).frame(height: 16)
                 }
-                Button("설정", systemImage: "gearshape", action: settings)
+                let settingsTitle = String(localized: "설정", bundle: .wattMac)
+                Button(settingsTitle, systemImage: "gearshape", action: settings)
                     .labelStyle(.iconOnly)
                     .font(.title2)
                     .foregroundStyle(Ink.muted)
                     .buttonStyle(.borderless)
                     .keyboardShortcut(",")
-                    .help("설정")
-                    .accessibilityLabel("설정")
+                    .help(settingsTitle)
+                    .accessibilityLabel(settingsTitle)
             }
             .frame(height: titlebarHeight)
             if let error = model.errorMessage {
@@ -37,10 +38,11 @@ struct MonitorHeader: View {
                     Image(systemName: "exclamationmark.triangle").foregroundStyle(Ink.drain)
                     Text(error).fixedSize(horizontal: false, vertical: true)
                     Spacer()
-                    Button("오류 닫기", systemImage: "xmark.circle") { model.errorMessage = nil }
+                    let dismissTitle = String(localized: "오류 닫기", bundle: .wattMac)
+                    Button(dismissTitle, systemImage: "xmark.circle") { model.errorMessage = nil }
                         .labelStyle(.iconOnly)
                         .buttonStyle(.borderless)
-                        .help("오류 닫기")
+                        .help(dismissTitle)
                 }
                 .font(.callout)
                 .padding(.bottom, compact ? 0 : 10)

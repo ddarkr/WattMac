@@ -30,7 +30,9 @@ struct PopoverView: View {
                     .padding(.bottom, 16)
             } else {
                 HStack {
-                    Text(model.reading.estimatedSystem ? "Mac 소비 전력 (추정)" : "Mac 소비 전력")
+                    Text(model.reading.estimatedSystem
+                        ? String(localized: "Mac 소비 전력 (추정)", bundle: .wattMac)
+                        : String(localized: "Mac 소비 전력", bundle: .wattMac))
                     Spacer()
                     Text(watts(model.reading.system)).font(.title2.bold())
                 }
@@ -40,7 +42,9 @@ struct PopoverView: View {
                 Divider().overlay(Ink.rule)
                 VStack(spacing: 4) {
                     HStack {
-                        Text("15분 평균").font(.callout.weight(.medium)).foregroundStyle(Ink.muted)
+                        Text(String(localized: "15분 평균", bundle: .wattMac))
+                            .font(.callout.weight(.medium))
+                            .foregroundStyle(Ink.muted)
                         Spacer()
                         Text(watts(PowerStats(points: model.recent).average)).font(.title3.weight(.semibold))
                     }
@@ -72,9 +76,10 @@ struct PopoverView: View {
     @ViewBuilder
     private var navigation: some View {
         Divider().overlay(Ink.rule)
+        let dashboardTitle = String(localized: "대시보드 열기", bundle: .wattMac)
         Button(action: dashboard) {
             HStack {
-                Label("대시보드 열기", systemImage: "chart.xyaxis.line")
+                Label(dashboardTitle, systemImage: "chart.xyaxis.line")
                 Spacer()
                 Image(systemName: "chevron.right").foregroundStyle(Ink.muted).accessibilityHidden(true)
             }
@@ -84,12 +89,12 @@ struct PopoverView: View {
         }
         .buttonStyle(.plain)
         .keyboardShortcut(.return, modifiers: [])
-        .accessibilityLabel("대시보드 열기")
+        .accessibilityLabel(dashboardTitle)
         if prefs.showBatterySettings {
             Divider().overlay(Ink.rule)
             Button(action: model.openBatterySettings) {
                 HStack {
-                    Label("배터리 설정…", systemImage: "battery.100percent")
+                    Label(String(localized: "배터리 설정…", bundle: .wattMac), systemImage: "battery.100percent")
                     Spacer()
                     Image(systemName: "arrow.up.forward").foregroundStyle(Ink.muted).accessibilityHidden(true)
                 }

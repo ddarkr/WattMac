@@ -8,11 +8,11 @@ enum MenuMetric: String, CaseIterable, Identifiable {
 
     var title: String {
         switch self {
-        case .system: "Mac 소비 전력"
-        case .input: "어댑터 입력"
-        case .battery: "배터리 충전·방전 전력"
-        case .percent: "배터리 잔량"
-        case .temperature: "배터리 온도"
+        case .system: String(localized: "Mac 소비 전력", bundle: .wattMac)
+        case .input: String(localized: "어댑터 입력", bundle: .wattMac)
+        case .battery: String(localized: "배터리 충전·방전 전력", bundle: .wattMac)
+        case .percent: String(localized: "배터리 잔량", bundle: .wattMac)
+        case .temperature: String(localized: "배터리 온도", bundle: .wattMac)
         }
     }
 

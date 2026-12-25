@@ -1,0 +1,4652 @@
+{
+  "sourceLanguage" : "ko",
+  "strings" : {
+    "%@ %@" : {
+      "comment" : "MenuDisplay.swift (Menu bar metric and reading) — 메뉴 막대 항목명과 단위가 포함된 표시값을 차례로 읽습니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ %@"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ %@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ %@"
+          }
+        }
+      }
+    },
+    "%@ %@, 충전 중" : {
+      "comment" : "MenuDisplay.swift — 메뉴 막대에서 배터리 잔량 항목명과 백분율 뒤에 충전 상태를 읽습니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ %@, 충전 중"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ %@, charging"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ %@、充電中"
+          }
+        }
+      }
+    },
+    "%@ Mac 소비 전력" : {
+      "comment" : "PowerChart.swift — 그래프의 손쉬운 사용 레이블입니다. 변수는 선택한 조회 기간입니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ Mac 소비 전력"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac Power Usage, %@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Macの消費電力、過去%@"
+          }
+        }
+      }
+    },
+    "%@ 모드가 적용됐는지 확인할 수 없습니다." : {
+      "comment" : "PowerModeController.swift — 변수는 선택한 에너지 모드 이름입니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ 모드가 적용됐는지 확인할 수 없습니다."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t confirm that Energy Mode is set to %@."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エネルギーモードが「%@」に切り替わったか確認できません。"
+          }
+        }
+      }
+    },
+    "%@ 아래로 이동" : {
+      "comment" : "SettingsView.swift — 순서 변경 버튼의 손쉬운 사용 레이블입니다. 변수는 메뉴 막대 항목명입니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ 아래로 이동"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Move %@ down"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@を下に移動"
+          }
+        }
+      }
+    },
+    "%@ 위로 이동" : {
+      "comment" : "SettingsView.swift — 순서 변경 버튼의 손쉬운 사용 레이블입니다. 변수는 메뉴 막대 항목명입니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ 위로 이동"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Move %@ up"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@を上に移動"
+          }
+        }
+      }
+    },
+    "%@ 표시 방식" : {
+      "comment" : "SettingsView.swift — 메뉴 막대 항목별 표시 방식 선택기입니다. 변수는 항목명입니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ 표시 방식"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Display style for %@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@の表示形式"
+          }
+        }
+      }
+    },
+    "%@: %@" : {
+      "comment" : "FlowMetric.swift — 전력 흐름도 도움말입니다. 항목명 뒤에 측정값, 추정값 또는 측정 불가 안내가 옵니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@: %@"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@: %@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@：%@"
+          }
+        }
+      }
+    },
+    "%@회" : {
+      "comment" : "BatteryOverview.swift, BatterySummary.swift, DetailsView.swift — 배터리 충전 사이클 수입니다. 변수는 지역별 숫자 서식을 적용한 문자열입니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@회"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@回"
+          }
+        }
+      }
+    },
+    "%lld%% 한도까지 충전됨" : {
+      "comment" : "ChargePolicy.swift — 설정한 충전 한도에 도달했습니다. 변수는 한도 백분율입니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld%% 한도까지 충전됨"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Charge Limit Reached (%lld%%)"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "上限の%lld%%まで充電済み"
+          }
+        }
+      }
+    },
+    "%lld%%까지 충전 중" : {
+      "comment" : "ChargePolicy.swift — 변수는 현재 잔량이 아니라 목표 충전 한도입니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld%%까지 충전 중"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Charging to %lld%%"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld%%まで充電中"
+          }
+        }
+      }
+    },
+    "%lld분" : {
+      "comment" : "MeasurementText.swift — 충전 또는 방전까지 남은 시간입니다. 변수는 분 단위 정수입니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld분"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld min"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld分"
+          }
+        }
+      }
+    },
+    "%lld시간" : {
+      "comment" : "MeasurementText.swift — 남은 시간이 정각 단위일 때 표시할 시간 수입니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld시간"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld hr"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld時間"
+          }
+        }
+      }
+    },
+    "%lld시간 %lld분" : {
+      "comment" : "MeasurementText.swift — 남은 시간입니다. 첫 변수는 시간 수, 둘째는 나머지 분입니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld시간 %lld분"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld hr %lld min"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld時間%lld分"
+          }
+        }
+      }
+    },
+    "%lld일" : {
+      "comment" : "SettingsView.swift — 전력 기록 보관 기간입니다. 변수는 일수입니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld일"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld days"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld日"
+          }
+        }
+      }
+    },
+    "%lld초" : {
+      "comment" : "SettingsView.swift — 메뉴 막대 갱신 주기입니다. 변수는 초 단위 정수입니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld초"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld sec"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld秒"
+          }
+        }
+      }
+    },
+    "+ 충전, − 방전" : {
+      "comment" : "DetailsView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "+ 충전, − 방전"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "+ charging, − discharging"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "+ は充電、− は放電"
+          }
+        }
+      }
+    },
+    "15분" : {
+      "comment" : "PowerChart.swift — 그래프 조회 기간입니다. 폭 312pt에 일곱 선택지가 들어가므로 짧게 표시합니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "15분"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "15m"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "15分"
+          }
+        }
+      }
+    },
+    "15분 평균" : {
+      "comment" : "PopoverView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "15분 평균"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "15-Minute Average"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "15分平均"
+          }
+        }
+      }
+    },
+    "1시간" : {
+      "comment" : "PowerChart.swift — 그래프 조회 기간입니다. 폭 312pt에 일곱 선택지가 들어가므로 짧게 표시합니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1시간"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1h"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1時間"
+          }
+        }
+      }
+    },
+    "30분" : {
+      "comment" : "PowerChart.swift — 그래프 조회 기간입니다. 폭 312pt에 일곱 선택지가 들어가므로 짧게 표시합니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "30분"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "30m"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "30分"
+          }
+        }
+      }
+    },
+    "5분" : {
+      "comment" : "PowerChart.swift — 그래프 조회 기간입니다. 폭 312pt에 일곱 선택지가 들어가므로 짧게 표시합니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "5분"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "5m"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "5分"
+          }
+        }
+      }
+    },
+    "CPU, GPU, ANE, DRAM, DCS 중 전력을 확인할 수 있는 항목의 합계" : {
+      "comment" : "FlowMetric.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CPU, GPU, ANE, DRAM, DCS 중 전력을 확인할 수 있는 항목의 합계"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The sum of the available CPU, GPU, Neural Engine, memory, and DCS power readings."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CPU、GPU、ANE、DRAM、DCSのうち、測定できた消費電力の合計"
+          }
+        }
+      }
+    },
+    "CSV 파일을 만들 수 없습니다. 저장 위치를 확인해 주세요." : {
+      "comment" : "History.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CSV 파일을 만들 수 없습니다. 저장 위치를 확인해 주세요."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t create the CSV file. Check the save location and try again."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CSVファイルを作成できません。保存先を確認してください。"
+          }
+        }
+      }
+    },
+    "CSV로 내보내기…" : {
+      "comment" : "SettingsView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CSV로 내보내기…"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Export as CSV…"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CSV形式で書き出す…"
+          }
+        }
+      }
+    },
+    "Mac 소비 전력" : {
+      "comment" : "DetailsView.swift, FlowMetric.swift, PopoverView.swift, Preferences.swift — Mac 자체가 사용하는 전력(W)입니다. 어댑터에서 받는 전력과 구별합니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac 소비 전력"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac Power Usage"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Macの消費電力"
+          }
+        }
+      }
+    },
+    "Mac 소비 전력 (추정)" : {
+      "comment" : "PopoverView.swift — 팝오버에 표시하는 Mac 소비 전력의 추정값입니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac 소비 전력 (추정)"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac Power Usage (Estimated)"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Macの消費電力（推定）"
+          }
+        }
+      }
+    },
+    "Mac 소비 전력에서 측정한 부품 전력을 뺀 값입니다. 측정하지 못한 부품의 전력과 센서별 측정 시차가 반영될 수 있습니다." : {
+      "comment" : "PowerFlow.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac 소비 전력에서 측정한 부품 전력을 뺀 값입니다. 측정하지 못한 부품의 전력과 센서별 측정 시차가 반영될 수 있습니다."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The Mac’s total power usage minus the sum of the component readings. Unmeasured components and differences in sensor timing can affect this value."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Macの消費電力から各部品の測定値の合計を引いた値です。未測定の部品の消費電力や、センサー間の測定時刻のずれが影響することがあります。"
+          }
+        }
+      }
+    },
+    "Mac 소비 전력을 확인할 수 없습니다" : {
+      "comment" : "PowerFlow.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac 소비 전력을 확인할 수 없습니다"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac power usage unavailable"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Macの消費電力を確認できません"
+          }
+        }
+      }
+    },
+    "Mac과 어댑터가 연결할 때 정한 최대 출력입니다." : {
+      "comment" : "DetailsView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac과 어댑터가 연결할 때 정한 최대 출력입니다."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The maximum power the Mac and adapter negotiated when they connected."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Macとアダプタが接続時に決定した最大出力です。"
+          }
+        }
+      }
+    },
+    "SoC 일부" : {
+      "comment" : "FlowMetric.swift — 일부 항목만 측정한 칩 전력입니다. 배터리 잔량이 아닙니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SoC 일부"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SoC (Partial)"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SoCの一部"
+          }
+        }
+      }
+    },
+    "WattMac 종료" : {
+      "comment" : "MenuBarController.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "WattMac 종료"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quit WattMac"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "WattMacを終了"
+          }
+        }
+      }
+    },
+    "macOS 충전 한도를 확인할 수 없습니다." : {
+      "comment" : "ChargeLimitSlider.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS 충전 한도를 확인할 수 없습니다."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t read the macOS charge limit."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOSの充電上限を確認できません。"
+          }
+        }
+      }
+    },
+    "macOS의 충전 한도를 변경합니다. 100%는 한도 해제입니다." : {
+      "comment" : "ChargeLimitSlider.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS의 충전 한도를 변경합니다. 100%는 한도 해제입니다."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Set the macOS charge limit. Choose 100% to remove the limit."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOSの充電上限を変更します。100%にすると上限が解除されます。"
+          }
+        }
+      }
+    },
+    "—  측정값 없음" : {
+      "comment" : "DetailsView.swift — 범례입니다. 대시는 값이 없음을 나타내며 0과 다릅니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "—  측정값 없음"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "—  No reading"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "—  測定値なし"
+          }
+        }
+      }
+    },
+    "‘지금 완전히 충전’ 버튼 표시" : {
+      "comment" : "SettingsView.swift — 팝오버에 버튼을 표시할지 정하는 설정입니다. 충전을 시작하지 않습니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "‘지금 완전히 충전’ 버튼 표시"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show the “Charge to Full Now” button"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "「今すぐフル充電」ボタンを表示"
+          }
+        }
+      }
+    },
+    "≈  추정값" : {
+      "comment" : "DetailsView.swift — 범례입니다. 근삿값 기호를 유지합니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "≈  추정값"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "≈  Estimate"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "≈  推定値"
+          }
+        }
+      }
+    },
+    "개요" : {
+      "comment" : "DashboardView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "개요"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Overview"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "概要"
+          }
+        }
+      }
+    },
+    "고성능" : {
+      "comment" : "PowerMode.swift — macOS 배터리 설정의 에너지 모드 선택지입니다. 시스템 용어에 맞춥니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "고성능"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "High Power"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "高出力"
+          }
+        }
+      }
+    },
+    "공급 전력을 확인할 수 없습니다" : {
+      "comment" : "PowerFlow.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "공급 전력을 확인할 수 없습니다"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Power input unavailable"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "供給電力を確認できません"
+          }
+        }
+      }
+    },
+    "공급 중인 전력이 없습니다" : {
+      "comment" : "PowerFlow.swift — 공급 전력이 0 W입니다. 측정할 수 없는 경우와 구별합니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "공급 중인 전력이 없습니다"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No power supplied"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "電力は供給されていません"
+          }
+        }
+      }
+    },
+    "권한 관리…" : {
+      "comment" : "PowerModeView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "권한 관리…"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manage Permissions…"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アクセス権を管理…"
+          }
+        }
+      }
+    },
+    "기록 모두 삭제…" : {
+      "comment" : "SettingsView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "기록 모두 삭제…"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete All History…"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すべての履歴を削除…"
+          }
+        }
+      }
+    },
+    "기록은 이 Mac에만 저장됩니다. 보관 기간을 줄이면 기간이 지난 기록은 바로 삭제됩니다." : {
+      "comment" : "SettingsView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "기록은 이 Mac에만 저장됩니다. 보관 기간을 줄이면 기간이 지난 기록은 바로 삭제됩니다."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "History is stored only on this Mac. If you shorten this period, records older than the new limit are deleted immediately."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "履歴はこのMacにのみ保存されます。保存期間を短くすると、新しい保存期間を過ぎた履歴はすぐに削除されます。"
+          }
+        }
+      }
+    },
+    "기록을 내보내지 못했습니다. %@" : {
+      "comment" : "MonitorController.swift — 변수는 오류의 구체적인 원인을 설명하는 메시지입니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "기록을 내보내지 못했습니다. %@"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t export history. %@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "履歴を書き出せませんでした。%@"
+          }
+        }
+      }
+    },
+    "기록을 삭제하지 못했습니다. %@" : {
+      "comment" : "MonitorController.swift — 변수는 오류의 구체적인 원인을 설명하는 메시지입니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "기록을 삭제하지 못했습니다. %@"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t delete history. %@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "履歴を削除できませんでした。%@"
+          }
+        }
+      }
+    },
+    "기존 설정을 유지하고 이번에만 100%까지 충전합니다." : {
+      "comment" : "ChargeLimitSlider.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "기존 설정을 유지하고 이번에만 100%까지 충전합니다."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Charge to 100% just this once without changing your charging settings."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "設定は変更せず、今回だけ100%まで充電します。"
+          }
+        }
+      }
+    },
+    "기타" : {
+      "comment" : "FlowMetric.swift — 측정한 부품 전력을 전체에서 뺀 나머지입니다. 좁은 전력 흐름도에 표시합니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "기타"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Other"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "その他"
+          }
+        }
+      }
+    },
+    "기타·미분류는 전체 소비 전력에서 측정된 부품 전력을 뺀 값입니다." : {
+      "comment" : "DetailsView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "기타·미분류는 전체 소비 전력에서 측정된 부품 전력을 뺀 값입니다."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“Other” or “Unclassified” shows total power usage minus the sum of the component readings."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "「その他」「未分類」は、全体の消費電力から各部品の測定値の合計を引いた値です。"
+          }
+        }
+      }
+    },
+    "남은 용량" : {
+      "comment" : "BatterySummary.swift, DetailsView.swift — 현재 남은 전하량(mAh)입니다. 백분율과 구별합니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "남은 용량"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remaining Capacity"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "残容量"
+          }
+        }
+      }
+    },
+    "내장 화면" : {
+      "comment" : "FlowMetric.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "내장 화면"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Built-in Display"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "内蔵画面"
+          }
+        }
+      }
+    },
+    "누적" : {
+      "comment" : "DashboardHistory.swift — 선택한 기간의 누적 에너지(Wh)입니다. 전력(W)과 구별합니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "누적"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Energy Used"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "積算電力量"
+          }
+        }
+      }
+    },
+    "다시 시도" : {
+      "comment" : "ChargeLimitSlider.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "다시 시도"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Try Again"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "再試行"
+          }
+        }
+      }
+    },
+    "다시 읽기" : {
+      "comment" : "PowerModeView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "다시 읽기"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Refresh"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "再読み込み"
+          }
+        }
+      }
+    },
+    "다크" : {
+      "comment" : "SettingsView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "다크"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dark"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ダーク"
+          }
+        }
+      }
+    },
+    "대기 중" : {
+      "comment" : "ReadingStatus.swift (Battery power is zero.) — 충전도 방전도 하지 않는 상태입니다. 최적화된 충전의 일시 정지와 구별합니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "대기 중"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Idle"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "待機中"
+          }
+        }
+      }
+    },
+    "대시보드 열기" : {
+      "comment" : "MenuBarController.swift, PopoverView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "대시보드 열기"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open Dashboard"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ダッシュボードを開く"
+          }
+        }
+      }
+    },
+    "도우미 다시 등록…" : {
+      "comment" : "PowerModeView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "도우미 다시 등록…"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Re-register Helper…"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ヘルパーを再登録…"
+          }
+        }
+      }
+    },
+    "도우미 등록 실패: %@" : {
+      "comment" : "PowerModeController.swift — 변수는 오류의 구체적인 원인을 설명하는 메시지입니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "도우미 등록 실패: %@"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t register the helper: %@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ヘルパーの登録に失敗しました：%@"
+          }
+        }
+      }
+    },
+    "도우미를 찾지 못했습니다. 응용 프로그램 폴더에 앱을 설치한 뒤 다시 시도하세요." : {
+      "comment" : "PowerModeController.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "도우미를 찾지 못했습니다. 응용 프로그램 폴더에 앱을 설치한 뒤 다시 시도하세요."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t find the helper. Move WattMac to the Applications folder and try again."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ヘルパーが見つかりません。アプリを「アプリケーション」フォルダにインストールしてから、やり直してください。"
+          }
+        }
+      }
+    },
+    "도우미에 연결할 수 없습니다. 다시 등록하세요." : {
+      "comment" : "PowerModeController.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "도우미에 연결할 수 없습니다. 다시 등록하세요."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t connect to the helper. Register it again."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ヘルパーに接続できません。再登録してください。"
+          }
+        }
+      }
+    },
+    "라이트" : {
+      "comment" : "SettingsView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "라이트"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Light"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ライト"
+          }
+        }
+      }
+    },
+    "로그인 시 자동 실행" : {
+      "comment" : "SettingsView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "로그인 시 자동 실행"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open at Login"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ログイン時に開く"
+          }
+        }
+      }
+    },
+    "로그인 항목 열기…" : {
+      "comment" : "SettingsView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "로그인 항목 열기…"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open Login Items…"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "「ログイン項目」を開く…"
+          }
+        }
+      }
+    },
+    "로그인 항목에서 WattMac의 백그라운드 실행을 끄면 모드 변경 권한이 해제됩니다." : {
+      "comment" : "PowerModeView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "로그인 항목에서 WattMac의 백그라운드 실행을 끄면 모드 변경 권한이 해제됩니다."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Turning off background activity for WattMac in Login Items revokes its permission to change Energy Mode."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "「ログイン項目」でWattMacのバックグラウンド実行をオフにすると、WattMacからエネルギーモードを変更できなくなります。"
+          }
+        }
+      }
+    },
+    "로그인 항목에서 허용…" : {
+      "comment" : "PowerModeView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "로그인 항목에서 허용…"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allow in Login Items…"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "「ログイン項目」で許可…"
+          }
+        }
+      }
+    },
+    "로그인 항목을 변경하지 못했습니다.\n%@" : {
+      "comment" : "SettingsController.swift — 변수는 오류의 구체적인 원인을 설명하는 메시지입니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "로그인 항목을 변경하지 못했습니다.\n%@"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t update Login Items.\n%@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ログイン項目を変更できませんでした。\n%@"
+          }
+        }
+      }
+    },
+    "많은 에너지를 사용하는 앱" : {
+      "comment" : "SettingsView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "많은 에너지를 사용하는 앱"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apps Using Significant Energy"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エネルギー消費の大きいアプリ"
+          }
+        }
+      }
+    },
+    "메뉴 막대" : {
+      "comment" : "SettingsView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "메뉴 막대"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Menu Bar"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "メニューバー"
+          }
+        }
+      }
+    },
+    "메뉴 막대 갱신 주기" : {
+      "comment" : "SettingsView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "메뉴 막대 갱신 주기"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Menu Bar Update Interval"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "メニューバーの更新間隔"
+          }
+        }
+      }
+    },
+    "메모리" : {
+      "comment" : "DetailsView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "메모리"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Memory"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "メモリ"
+          }
+        }
+      }
+    },
+    "모두 삭제" : {
+      "comment" : "SettingsView.swift — 이 Mac에 저장된 전력 기록 전체를 삭제하는 확인 버튼입니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "모두 삭제"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete All"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すべて削除"
+          }
+        }
+      }
+    },
+    "모드 변경 허용…" : {
+      "comment" : "PowerModeView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "모드 변경 허용…"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allow Mode Changes…"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "モードの変更を許可…"
+          }
+        }
+      }
+    },
+    "미리 보기" : {
+      "comment" : "SettingsView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "미리 보기"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Preview"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プレビュー"
+          }
+        }
+      }
+    },
+    "미분류" : {
+      "comment" : "FlowMetric.swift — 일부 부품을 측정하지 못했을 때의 나머지 전력입니다. 짧게 표시합니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "미분류"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unclassified"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未分類"
+          }
+        }
+      }
+    },
+    "방전 중" : {
+      "comment" : "ReadingStatus.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "방전 중"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Discharging"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "放電中"
+          }
+        }
+      }
+    },
+    "배터리" : {
+      "comment" : "BatteryOverview.swift, BatterySummary.swift, DetailsView.swift, FlowMetric.swift, PowerModeView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "배터리"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Battery"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "バッテリー"
+          }
+        }
+      }
+    },
+    "배터리 대기" : {
+      "comment" : "FlowMetric.swift — 전력 흐름도의 짧은 레이블입니다. 측정한 배터리 전력이 0 W입니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "배터리 대기"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Battery Idle"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "バッテリー待機中"
+          }
+        }
+      }
+    },
+    "배터리 방전" : {
+      "comment" : "FlowMetric.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "배터리 방전"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Battery Drain"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "バッテリー放電中"
+          }
+        }
+      }
+    },
+    "배터리 사용 중" : {
+      "comment" : "ReadingStatus.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "배터리 사용 중"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "On Battery"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "バッテリーで動作中"
+          }
+        }
+      }
+    },
+    "배터리 상세 정보" : {
+      "comment" : "OverviewView.swift, SettingsView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "배터리 상세 정보"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Battery Details"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "バッテリーの詳細"
+          }
+        }
+      }
+    },
+    "배터리 설정 바로가기" : {
+      "comment" : "SettingsView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "배터리 설정 바로가기"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Battery Settings Shortcut"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "バッテリー設定へのショートカット"
+          }
+        }
+      }
+    },
+    "배터리 설정…" : {
+      "comment" : "PopoverView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "배터리 설정…"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Battery Settings…"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "バッテリー設定…"
+          }
+        }
+      }
+    },
+    "배터리 안에 표시" : {
+      "comment" : "MenuDisplay.swift — 메뉴 막대의 배터리 아이콘 안에 수치를 표시하는 방식입니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "배터리 안에 표시"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inside Battery Icon"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アイコン内に表示"
+          }
+        }
+      }
+    },
+    "배터리 온도" : {
+      "comment" : "Preferences.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "배터리 온도"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Battery Temperature"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "バッテリー温度"
+          }
+        }
+      }
+    },
+    "배터리 잔량" : {
+      "comment" : "BatteryIndicator.swift, Preferences.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "배터리 잔량"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Battery Level"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "バッテリー残量"
+          }
+        }
+      }
+    },
+    "배터리 전력" : {
+      "comment" : "DetailsView.swift — 양수는 충전, 음수는 방전, 0 W는 대기 상태입니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "배터리 전력"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Battery Power"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "バッテリー電力"
+          }
+        }
+      }
+    },
+    "배터리 충전" : {
+      "comment" : "FlowMetric.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "배터리 충전"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Battery Charge"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "バッテリー充電中"
+          }
+        }
+      }
+    },
+    "배터리 충전·방전 전력" : {
+      "comment" : "Preferences.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "배터리 충전·방전 전력"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Battery Power Flow"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "バッテリーの充放電電力"
+          }
+        }
+      }
+    },
+    "변경 중" : {
+      "comment" : "PowerModeView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "변경 중"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Changing…"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "変更中"
+          }
+        }
+      }
+    },
+    "보관 기간" : {
+      "comment" : "SettingsView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "보관 기간"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keep history for"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保存期間"
+          }
+        }
+      }
+    },
+    "보관 기간을 적용하지 못했습니다. %@" : {
+      "comment" : "MonitorController.swift — 변수는 오류의 구체적인 원인을 설명하는 메시지입니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "보관 기간을 적용하지 못했습니다. %@"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t apply the new retention period. %@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保存期間を適用できませんでした。%@"
+          }
+        }
+      }
+    },
+    "부품별 전력 분배를 확인할 수 없습니다" : {
+      "comment" : "PowerFlow.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "부품별 전력 분배를 확인할 수 없습니다"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Power breakdown unavailable"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "部品別の消費電力を確認できません"
+          }
+        }
+      }
+    },
+    "부품별 추정 전력" : {
+      "comment" : "DetailsView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "부품별 추정 전력"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Estimated Power by Component"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "部品別の推定消費電力"
+          }
+        }
+      }
+    },
+    "부품별 합계가 전체 전력보다 큽니다" : {
+      "comment" : "PowerFlow.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "부품별 합계가 전체 전력보다 큽니다"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Component total exceeds Mac power usage"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "各部品の合計がMacの消費電力を超えています"
+          }
+        }
+      }
+    },
+    "사이클" : {
+      "comment" : "BatterySummary.swift, DetailsView.swift — 배터리 충전 사이클 수의 짧은 레이블입니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "사이클"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cycles"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サイクル"
+          }
+        }
+      }
+    },
+    "상세 정보" : {
+      "comment" : "DashboardView.swift, PowerFlowView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "상세 정보"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Details"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "詳細"
+          }
+        }
+      }
+    },
+    "상태 확인 불가" : {
+      "comment" : "ReadingStatus.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "상태 확인 불가"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Status Unavailable"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "状態不明"
+          }
+        }
+      }
+    },
+    "설계 용량" : {
+      "comment" : "DetailsView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "설계 용량"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Design Capacity"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "設計容量"
+          }
+        }
+      }
+    },
+    "설정" : {
+      "comment" : "MonitorHeader.swift, WindowController.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "설정"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Settings"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "設定"
+          }
+        }
+      }
+    },
+    "설정…" : {
+      "comment" : "MenuBarController.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "설정…"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Settings…"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "設定…"
+          }
+        }
+      }
+    },
+    "소비 전력 구성" : {
+      "comment" : "HorizontalFlow.swift, OverviewView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "소비 전력 구성"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Power Breakdown"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "消費電力の内訳"
+          }
+        }
+      }
+    },
+    "소비 전력 추이" : {
+      "comment" : "PowerFlowView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "소비 전력 추이"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Power Usage Over Time"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "消費電力の推移"
+          }
+        }
+      }
+    },
+    "소비 전력(W)" : {
+      "comment" : "PowerChart.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "소비 전력(W)"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Power Usage (W)"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "消費電力（W）"
+          }
+        }
+      }
+    },
+    "소비 전력이 기록되면 여기에 표시됩니다." : {
+      "comment" : "PowerChart.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "소비 전력이 기록되면 여기에 표시됩니다."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Power readings will appear here when available."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "消費電力が記録されると、ここに表示されます。"
+          }
+        }
+      }
+    },
+    "수치만" : {
+      "comment" : "MenuDisplay.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "수치만"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Value Only"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "数値のみ"
+          }
+        }
+      }
+    },
+    "시각" : {
+      "comment" : "PowerChart.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "시각"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Time"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "時刻"
+          }
+        }
+      }
+    },
+    "시스템 설정" : {
+      "comment" : "SettingsView.swift — 화면 모드를 macOS의 모양 설정에 맞추는 선택지입니다. 설정 앱을 열지 않습니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "시스템 설정"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Match System"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "システム設定に従う"
+          }
+        }
+      }
+    },
+    "시스템 설정에서 배터리를 열지 못했습니다." : {
+      "comment" : "PopoverActions.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "시스템 설정에서 배터리를 열지 못했습니다."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t open Battery in System Settings."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "システム設定の「バッテリー」を開けませんでした。"
+          }
+        }
+      }
+    },
+    "아래로" : {
+      "comment" : "SettingsView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "아래로"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Move Down"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "下へ"
+          }
+        }
+      }
+    },
+    "아이콘과 수치" : {
+      "comment" : "MenuDisplay.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "아이콘과 수치"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Icon and Value"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アイコンと数値"
+          }
+        }
+      }
+    },
+    "아이콘만" : {
+      "comment" : "MenuDisplay.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "아이콘만"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Icon Only"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アイコンのみ"
+          }
+        }
+      }
+    },
+    "앱별 CPU 사용률" : {
+      "comment" : "DetailsView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "앱별 CPU 사용률"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CPU Usage by App"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アプリ別のCPU使用率"
+          }
+        }
+      }
+    },
+    "앱별 에너지 사용량을 불러올 수 없습니다." : {
+      "comment" : "SignificantEnergyView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "앱별 에너지 사용량을 불러올 수 없습니다."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t load energy usage by app."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アプリ別のエネルギー使用量を読み込めません。"
+          }
+        }
+      }
+    },
+    "어댑터 미연결" : {
+      "comment" : "FlowMetric.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "어댑터 미연결"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Adapter"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アダプタ未接続"
+          }
+        }
+      }
+    },
+    "어댑터 연결 · 배터리 대기 중" : {
+      "comment" : "ReadingStatus.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "어댑터 연결 · 배터리 대기 중"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plugged In · Battery Idle"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アダプタ接続中・バッテリー待機中"
+          }
+        }
+      }
+    },
+    "어댑터 연결 · 배터리 방전 중" : {
+      "comment" : "ReadingStatus.swift — 어댑터를 연결했지만 배터리에서도 전력을 공급하는 상태입니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "어댑터 연결 · 배터리 방전 중"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plugged In · Discharging"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アダプタ接続中・バッテリー放電中"
+          }
+        }
+      }
+    },
+    "어댑터 연결 · 배터리 충전 중" : {
+      "comment" : "ReadingStatus.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "어댑터 연결 · 배터리 충전 중"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plugged In · Charging"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アダプタ接続中・バッテリー充電中"
+          }
+        }
+      }
+    },
+    "어댑터 연결됨" : {
+      "comment" : "ReadingStatus.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "어댑터 연결됨"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plugged In"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アダプタ接続中"
+          }
+        }
+      }
+    },
+    "어댑터 입력" : {
+      "comment" : "FlowMetric.swift, Preferences.swift — 어댑터에서 Mac으로 들어오는 전력(W)입니다. 최대 출력과 다릅니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "어댑터 입력"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adapter Power"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アダプタからの入力"
+          }
+        }
+      }
+    },
+    "어댑터와 전력 공급" : {
+      "comment" : "DetailsView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "어댑터와 전력 공급"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adapter and Power Input"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アダプタと電力供給"
+          }
+        }
+      }
+    },
+    "에너지 모드" : {
+      "comment" : "PowerModeView.swift, SettingsView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "에너지 모드"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Energy Mode"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エネルギーモード"
+          }
+        }
+      }
+    },
+    "에너지 모드만 변경할 수 있는 백그라운드 도우미를 등록합니다. 시스템 설정에서 관리자 승인이 필요합니다." : {
+      "comment" : "PowerModeView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "에너지 모드만 변경할 수 있는 백그라운드 도우미를 등록합니다. 시스템 설정에서 관리자 승인이 필요합니다."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Register a background helper that can change only Energy Mode. This requires administrator approval in System Settings."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エネルギーモードの変更だけを行うバックグラウンドヘルパーを登録します。システム設定で管理者の承認が必要です。"
+          }
+        }
+      }
+    },
+    "에너지 사용량 확인 중…" : {
+      "comment" : "SignificantEnergyView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "에너지 사용량 확인 중…"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Checking energy usage…"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エネルギー使用量を確認中…"
+          }
+        }
+      }
+    },
+    "에너지를 많이 사용하는 앱" : {
+      "comment" : "SignificantEnergyView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "에너지를 많이 사용하는 앱"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apps Using Significant Energy"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エネルギー消費の大きいアプリ"
+          }
+        }
+      }
+    },
+    "에너지를 많이 사용하는 앱 없음" : {
+      "comment" : "SignificantEnergyView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "에너지를 많이 사용하는 앱 없음"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Apps Using Significant Energy"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エネルギー消費の大きいアプリはありません"
+          }
+        }
+      }
+    },
+    "예상 사용 시간" : {
+      "comment" : "BatterySummary.swift, DetailsView.swift — 배터리가 소진될 때까지 남은 시간입니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "예상 사용 시간"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Time Remaining"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "推定残り時間"
+          }
+        }
+      }
+    },
+    "오류 닫기" : {
+      "comment" : "MonitorHeader.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "오류 닫기"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dismiss Error"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エラーを閉じる"
+          }
+        }
+      }
+    },
+    "온도" : {
+      "comment" : "BatteryOverview.swift, BatterySummary.swift, DetailsView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "온도"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temperature"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "温度"
+          }
+        }
+      }
+    },
+    "완전 충전 용량" : {
+      "comment" : "DetailsView.swift — 현재 배터리를 완전히 충전했을 때의 용량(mAh)입니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "완전 충전 용량"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Full Charge Capacity"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "完全充電時の容量"
+          }
+        }
+      }
+    },
+    "완전히 충전됨" : {
+      "comment" : "ChargePolicy.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "완전히 충전됨"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fully Charged"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "充電完了"
+          }
+        }
+      }
+    },
+    "월간" : {
+      "comment" : "PowerChart.swift — 그래프 조회 기간입니다. 폭 312pt에 일곱 선택지가 들어가므로 짧게 표시합니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "월간"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Month"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1か月"
+          }
+        }
+      }
+    },
+    "위로" : {
+      "comment" : "SettingsView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "위로"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Move Up"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "上へ"
+          }
+        }
+      }
+    },
+    "윈도우 닫기" : {
+      "comment" : "MenuBarController.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "윈도우 닫기"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Close Window"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ウインドウを閉じる"
+          }
+        }
+      }
+    },
+    "이 Mac에 저장된 기록이 모두 삭제됩니다. 이 작업은 되돌릴 수 없습니다." : {
+      "comment" : "SettingsView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 Mac에 저장된 기록이 모두 삭제됩니다. 이 작업은 되돌릴 수 없습니다."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All power usage history on this Mac will be deleted. You can’t undo this action."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このMacに保存されているすべての履歴が削除されます。この操作は取り消せません。"
+          }
+        }
+      }
+    },
+    "이 전원에서는 지원하지 않습니다." : {
+      "comment" : "PowerModeView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 전원에서는 지원하지 않습니다."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not supported with this power source."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "この電源では使用できません。"
+          }
+        }
+      }
+    },
+    "이력 파일과 다른 위치에 CSV를 저장해 주세요." : {
+      "comment" : "History.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이력 파일과 다른 위치에 CSV를 저장해 주세요."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose a different location for the CSV file so it won’t overwrite your history."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "履歴ファイルとは別の場所にCSVを保存してください。"
+          }
+        }
+      }
+    },
+    "일간" : {
+      "comment" : "PowerChart.swift — 그래프 조회 기간입니다. 폭 312pt에 일곱 선택지가 들어가므로 짧게 표시합니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "일간"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Day"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1日"
+          }
+        }
+      }
+    },
+    "일반" : {
+      "comment" : "SettingsView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "일반"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "General"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "一般"
+          }
+        }
+      }
+    },
+    "일시 충전을 요청하지 못했습니다. 충전 상태를 확인하세요." : {
+      "comment" : "ChargeLimitSlider.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "일시 충전을 요청하지 못했습니다. 충전 상태를 확인하세요."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t request a one-time full charge. Check the charging status."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "「今すぐフル充電」を実行できませんでした。充電状態を確認してください。"
+          }
+        }
+      }
+    },
+    "입력 전류" : {
+      "comment" : "DetailsView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "입력 전류"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Input Current"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "入力電流"
+          }
+        }
+      }
+    },
+    "입력 전압" : {
+      "comment" : "DetailsView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "입력 전압"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Input Voltage"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "入力電圧"
+          }
+        }
+      }
+    },
+    "입력·소비 측정 차이 %@\n배터리 충방전을 반영한 공급 전력과 Mac 소비 전력의 차이입니다. 센서마다 측정 시점이 다를 수 있습니다." : {
+      "comment" : "FlowMetric.swift — 변수는 공급 전력과 소비 전력의 차이(W)입니다. 첫 줄 뒤에 설명이 이어집니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "입력·소비 측정 차이 %@\n배터리 충방전을 반영한 공급 전력과 Mac 소비 전력의 차이입니다. 센서마다 측정 시점이 다를 수 있습니다."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Difference between power input and usage: %@\nPower input accounts for battery charging and discharging. Sensors may take readings at different times."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "入力電力と消費電力の差：%@\nバッテリーの充放電を考慮した供給電力と、Macの消費電力との差です。センサーによって測定時刻が異なる場合があります。"
+          }
+        }
+      }
+    },
+    "자동" : {
+      "comment" : "PowerMode.swift — macOS 배터리 설정의 에너지 모드 선택지입니다. 시스템 용어에 맞춥니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "자동"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatic"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自動"
+          }
+        }
+      }
+    },
+    "자동 실행하려면 로그인 항목에서 허용하세요." : {
+      "comment" : "SettingsView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "자동 실행하려면 로그인 항목에서 허용하세요."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "To open WattMac at login, allow it in Login Items."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ログイン時に開くには、「ログイン項目」で許可してください。"
+          }
+        }
+      }
+    },
+    "잔량" : {
+      "comment" : "DetailsView.swift — 현재 배터리 충전 수준(%)입니다. 네 항목을 한 줄에 표시합니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "잔량"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Charge Level"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "残量"
+          }
+        }
+      }
+    },
+    "저전력" : {
+      "comment" : "PowerMode.swift — macOS 배터리 설정의 에너지 모드 선택지입니다. 시스템 용어에 맞춥니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "저전력"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Low Power"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "低電力"
+          }
+        }
+      }
+    },
+    "전력 공급" : {
+      "comment" : "HorizontalFlow.swift, OverviewView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "전력 공급"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Power Sources"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "電力供給"
+          }
+        }
+      }
+    },
+    "전력 기록을 불러오지 못했습니다. %@" : {
+      "comment" : "MonitorController.swift — 변수는 오류의 구체적인 원인을 설명하는 메시지입니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "전력 기록을 불러오지 못했습니다. %@"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t load power usage history. %@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "電力使用履歴を読み込めませんでした。%@"
+          }
+        }
+      }
+    },
+    "전력 기록을 저장하지 못했습니다. %@" : {
+      "comment" : "MonitorController.swift — 변수는 오류의 구체적인 원인을 설명하는 메시지입니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "전력 기록을 저장하지 못했습니다. %@"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t save power usage history. %@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "電力使用履歴を保存できませんでした。%@"
+          }
+        }
+      }
+    },
+    "전력 사용 기록" : {
+      "comment" : "SettingsView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "전력 사용 기록"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Power Usage History"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "電力使用履歴"
+          }
+        }
+      }
+    },
+    "전력 사용 기록.csv" : {
+      "comment" : "SettingsController.swift (Export filename. Keep the .csv extension.)",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "전력 사용 기록.csv"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Power Usage History.csv"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "電力使用履歴.csv"
+          }
+        }
+      }
+    },
+    "전력 사용 기록을 모두 삭제할까요?" : {
+      "comment" : "SettingsView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "전력 사용 기록을 모두 삭제할까요?"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete all power usage history?"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "電力使用履歴をすべて削除しますか？"
+          }
+        }
+      }
+    },
+    "전력 이력 처리 오류: %@" : {
+      "comment" : "History.swift — 변수는 오류의 구체적인 원인을 설명하는 메시지입니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "전력 이력 처리 오류: %@"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t process power usage history: %@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "電力使用履歴の処理中にエラーが発生しました：%@"
+          }
+        }
+      }
+    },
+    "전력 이력 쿼리가 비어 있습니다." : {
+      "comment" : "History.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "전력 이력 쿼리가 비어 있습니다."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The power usage history query is empty."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "電力使用履歴のクエリが空です。"
+          }
+        }
+      }
+    },
+    "전력 이력을 열 수 없습니다: %@" : {
+      "comment" : "History.swift — 변수는 오류의 구체적인 원인을 설명하는 메시지입니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "전력 이력을 열 수 없습니다: %@"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t open power usage history: %@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "電力使用履歴を開けません：%@"
+          }
+        }
+      }
+    },
+    "전력 흐름" : {
+      "comment" : "DashboardView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "전력 흐름"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Power Flow"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "電力の流れ"
+          }
+        }
+      }
+    },
+    "전력 흐름도" : {
+      "comment" : "SettingsView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "전력 흐름도"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Power Flow Diagram"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "電力フロー図"
+          }
+        }
+      }
+    },
+    "전원 공급원 및 충전 상태" : {
+      "comment" : "SettingsView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "전원 공급원 및 충전 상태"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Power Source and Charging Status"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "電源と充電状態"
+          }
+        }
+      }
+    },
+    "전원 상태 확인 불가" : {
+      "comment" : "ReadingStatus.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "전원 상태 확인 불가"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Power Source Unknown"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "電源の状態が不明です"
+          }
+        }
+      }
+    },
+    "전원 어댑터" : {
+      "comment" : "PowerModeView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "전원 어댑터"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Power Adapter"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "電源アダプタ"
+          }
+        }
+      }
+    },
+    "전원 확인 불가" : {
+      "comment" : "PowerModeView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "전원 확인 불가"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unknown Source"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "電源不明"
+          }
+        }
+      }
+    },
+    "전체 %@" : {
+      "comment" : "DetailsView.swift — 부품별 전력 패널의 머리말입니다. 변수는 Mac 전체 소비 전력 표시값입니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "전체 %@"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Total: %@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "合計 %@"
+          }
+        }
+      }
+    },
+    "조회 기간" : {
+      "comment" : "DashboardHistory.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "조회 기간"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Time Range"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "表示期間"
+          }
+        }
+      }
+    },
+    "주간" : {
+      "comment" : "PowerChart.swift — 그래프 조회 기간입니다. 폭 312pt에 일곱 선택지가 들어가므로 짧게 표시합니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "주간"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Week"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1週間"
+          }
+        }
+      }
+    },
+    "지금 완전히 충전" : {
+      "comment" : "ChargeLimitSlider.swift (One-time charge button) — 기존 한도를 유지하고 이번만 100%까지 충전하는 동작입니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "지금 완전히 충전"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Charge to Full Now"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "今すぐフル充電"
+          }
+        }
+      }
+    },
+    "지원 안 함" : {
+      "comment" : "ChargeLimitSlider.swift, PowerModeView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "지원 안 함"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not Supported"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "非対応"
+          }
+        }
+      }
+    },
+    "체크한 항목이 위에서부터 왼쪽 순서로 표시됩니다. 화살표로 순서를 바꿀 수 있습니다." : {
+      "comment" : "SettingsView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "체크한 항목이 위에서부터 왼쪽 순서로 표시됩니다. 화살표로 순서를 바꿀 수 있습니다."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Selected items appear from left to right in the order listed. Use the arrows to change the order."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択した項目は、リストの上から順にメニューバーに左から並びます。矢印で順序を変更できます。"
+          }
+        }
+      }
+    },
+    "최근 15분 소비 전력 그래프" : {
+      "comment" : "SettingsView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "최근 15분 소비 전력 그래프"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "15-Minute Power Usage Graph"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "過去15分間の消費電力グラフ"
+          }
+        }
+      }
+    },
+    "최대" : {
+      "comment" : "DashboardHistory.swift — 선택한 기간의 최대 소비 전력(W)입니다. 짧게 표시합니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "최대"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Peak"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最大"
+          }
+        }
+      }
+    },
+    "최대 %@" : {
+      "comment" : "PowerChart.swift — 그래프 최고점 위의 짧은 주석입니다. 변수에 W 단위가 포함됩니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "최대 %@"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Peak: %@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最大 %@"
+          }
+        }
+      }
+    },
+    "최대 소비 전력" : {
+      "comment" : "PowerChart.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "최대 소비 전력"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Peak Power Usage"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最大消費電力"
+          }
+        }
+      }
+    },
+    "최대 용량" : {
+      "comment" : "BatteryOverview.swift, BatterySummary.swift, DetailsView.swift — 새 배터리 대비 현재 완전 충전 용량의 비율(%)입니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "최대 용량"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Maximum Capacity"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最大容量"
+          }
+        }
+      }
+    },
+    "최대 출력 %@" : {
+      "comment" : "DetailsView.swift — 변수는 Mac과 어댑터가 합의한 최대 출력 표시값입니다. 현재 입력과 구별합니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "최대 출력 %@"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Max Output: %@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最大出力 %@"
+          }
+        }
+      }
+    },
+    "추정 %@" : {
+      "comment" : "FlowMetric.swift — 전력 흐름도에서 추정값임을 소리로 알립니다. 변수에 W 단위가 포함됩니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "추정 %@"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Estimated: %@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "推定 %@"
+          }
+        }
+      }
+    },
+    "충전 대기 중" : {
+      "comment" : "ChargePolicy.swift (Optimized charging is on hold.) — 최적화된 배터리 충전으로 충전을 보류한 상태입니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "충전 대기 중"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Charging on Hold"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "充電を保留中"
+          }
+        }
+      }
+    },
+    "충전 사이클" : {
+      "comment" : "BatteryOverview.swift, BatterySummary.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "충전 사이클"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Charge Cycles"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "充放電回数"
+          }
+        }
+      }
+    },
+    "충전 완료까지" : {
+      "comment" : "BatterySummary.swift, DetailsView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "충전 완료까지"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Time to Full"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "充電完了まで"
+          }
+        }
+      }
+    },
+    "충전 중" : {
+      "comment" : "ChargePolicy.swift, ReadingStatus.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "충전 중"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Charging"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "充電中"
+          }
+        }
+      }
+    },
+    "충전 중이 아님" : {
+      "comment" : "ChargePolicy.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "충전 중이 아님"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not Charging"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "充電していません"
+          }
+        }
+      }
+    },
+    "충전 한도" : {
+      "comment" : "ChargeLimitSlider.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "충전 한도"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Charge Limit"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "充電上限"
+          }
+        }
+      }
+    },
+    "충전 한도 일시 해제" : {
+      "comment" : "ChargePolicy.swift — 한도를 이번 충전에만 적용하지 않는다는 상태 표시입니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "충전 한도 일시 해제"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Charge Limit Temporarily Off"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "充電上限を一時的に解除中"
+          }
+        }
+      }
+    },
+    "충전 한도가 적용되지 않아 시스템 설정값을 표시합니다." : {
+      "comment" : "ChargeLimitSlider.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "충전 한도가 적용되지 않아 시스템 설정값을 표시합니다."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t apply the charge limit. The value shown is from System Settings."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "充電上限が適用されなかったため、システム設定の値を表示しています。"
+          }
+        }
+      }
+    },
+    "취소" : {
+      "comment" : "SettingsView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "취소"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancel"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "キャンセル"
+          }
+        }
+      }
+    },
+    "측정 구간" : {
+      "comment" : "PowerChart.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "측정 구간"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Measurement Interval"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "測定区間"
+          }
+        }
+      }
+    },
+    "측정값 없음" : {
+      "comment" : "FlowMetric.swift — 전력 흐름도에서 측정값을 읽을 수 없다는 안내입니다. 0 W가 아닙니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "측정값 없음"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No reading"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "測定値なし"
+          }
+        }
+      }
+    },
+    "칩 내부 기타" : {
+      "comment" : "DetailsView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "칩 내부 기타"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Other (SoC)"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "チップ内のその他"
+          }
+        }
+      }
+    },
+    "칩 전체 전력에서 CPU, GPU, ANE, DRAM, DCS를 뺀 값입니다." : {
+      "comment" : "DetailsView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "칩 전체 전력에서 CPU, GPU, ANE, DRAM, DCS를 뺀 값입니다."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Total SoC power minus the power used by the CPU, GPU, Neural Engine, memory, and DCS."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "チップ全体の消費電力からCPU、GPU、ANE、DRAM、DCSの消費電力を引いた値です。"
+          }
+        }
+      }
+    },
+    "칩 전체 전력입니다. 세부 항목과의 차이는 상세 정보의 ‘칩 내부 기타’에서 확인하세요." : {
+      "comment" : "FlowMetric.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "칩 전체 전력입니다. 세부 항목과의 차이는 상세 정보의 ‘칩 내부 기타’에서 확인하세요."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Total SoC power. “Other (SoC)” in Details shows the difference between this total and the sum of the individual readings."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "チップ全体の消費電力です。内訳の合計との差は、「詳細」の「チップ内のその他」で確認できます。"
+          }
+        }
+      }
+    },
+    "코어 1개 = 100%" : {
+      "comment" : "DetailsView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "코어 1개 = 100%"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 core = 100%"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1コア = 100%"
+          }
+        }
+      }
+    },
+    "팝오버" : {
+      "comment" : "SettingsView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "팝오버"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Popover"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ポップオーバー"
+          }
+        }
+      }
+    },
+    "평균" : {
+      "comment" : "DashboardHistory.swift — 선택한 기간의 평균 소비 전력(W)입니다. 통계 세 개를 한 줄에 표시합니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "평균"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Average"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "平均"
+          }
+        }
+      }
+    },
+    "평균 소비 전력" : {
+      "comment" : "PowerChart.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "평균 소비 전력"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Average Power Usage"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "平均消費電力"
+          }
+        }
+      }
+    },
+    "현재 전원의 에너지 모드를 읽을 수 없습니다." : {
+      "comment" : "PowerModeController.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "현재 전원의 에너지 모드를 읽을 수 없습니다."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t read the Energy Mode setting for this power source."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "現在の電源に設定されているエネルギーモードを取得できません。"
+          }
+        }
+      }
+    },
+    "현재 표시할 앱 사용량이 없습니다." : {
+      "comment" : "DetailsView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "현재 표시할 앱 사용량이 없습니다."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No CPU usage data available for individual apps."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "現在、CPU使用率を表示できるアプリはありません。"
+          }
+        }
+      }
+    },
+    "화면 모드" : {
+      "comment" : "SettingsView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "화면 모드"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Appearance"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "外観モード"
+          }
+        }
+      }
+    },
+    "확인" : {
+      "comment" : "SettingsView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "확인"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
+          }
+        }
+      }
+    },
+    "확인 시각  %@" : {
+      "comment" : "DetailsView.swift — 변수는 측정 시각을 현지 형식으로 표시한 문자열입니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "확인 시각  %@"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Last checked  %@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "確認時刻  %@"
+          }
+        }
+      }
+    },
+    "확인 중" : {
+      "comment" : "ChargeLimitSlider.swift, PowerModeView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "확인 중"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Checking…"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "確認中"
+          }
+        }
+      }
+    },
+    "활성 상태 보기를 열 수 없습니다." : {
+      "comment" : "SignificantEnergyView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "활성 상태 보기를 열 수 없습니다."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t open Activity Monitor."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アクティビティモニタを開けません。"
+          }
+        }
+      }
+    },
+    "활성 상태 보기에서 %@ 에너지 사용량 보기" : {
+      "comment" : "SignificantEnergyView.swift — 변수는 앱 이름입니다. 활성 상태 보기의 에너지 탭을 여는 버튼입니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "활성 상태 보기에서 %@ 에너지 사용량 보기"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "View energy usage for %@ in Activity Monitor"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アクティビティモニタで%@のエネルギー使用量を表示"
+          }
+        }
+      }
+    },
+    "활성 상태 보기의 에너지 탭을 엽니다" : {
+      "comment" : "SignificantEnergyView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "활성 상태 보기의 에너지 탭을 엽니다"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opens the Energy tab in Activity Monitor"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アクティビティモニタの「エネルギー」タブを開きます"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

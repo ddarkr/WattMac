@@ -46,14 +46,23 @@ final class MenuBarController: NSObject, NSPopoverDelegate {
 
     private func commands() -> NSMenu {
         let menu = NSMenu()
-        menu.addItem(withTitle: "대시보드 열기", action: #selector(WindowController.openDashboard), keyEquivalent: "d")
-            .target = windows
-        menu.addItem(withTitle: "설정…", action: #selector(WindowController.openSettings), keyEquivalent: ",")
-            .target = windows
+        menu.addItem(
+            withTitle: String(localized: "대시보드 열기", bundle: .wattMac),
+            action: #selector(WindowController.openDashboard), keyEquivalent: "d"
+        ).target = windows
+        menu.addItem(
+            withTitle: String(localized: "설정…", bundle: .wattMac),
+            action: #selector(WindowController.openSettings), keyEquivalent: ","
+        ).target = windows
         menu.addItem(.separator())
-        menu.addItem(withTitle: "윈도우 닫기", action: #selector(NSWindow.performClose(_:)), keyEquivalent: "w")
-        menu.addItem(withTitle: "WattMac 종료", action: #selector(NSApplication.terminate(_:)), keyEquivalent: "q")
-            .target = NSApp
+        menu.addItem(
+            withTitle: String(localized: "윈도우 닫기", bundle: .wattMac),
+            action: #selector(NSWindow.performClose(_:)), keyEquivalent: "w"
+        )
+        menu.addItem(
+            withTitle: String(localized: "WattMac 종료", bundle: .wattMac),
+            action: #selector(NSApplication.terminate(_:)), keyEquivalent: "q"
+        ).target = NSApp
         return menu
     }
 

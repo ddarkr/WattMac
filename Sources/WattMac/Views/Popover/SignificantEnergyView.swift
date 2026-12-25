@@ -6,12 +6,13 @@ struct SignificantEnergyView: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 5) {
             if controller.loading {
-                Text("에너지 사용량 확인 중…")
+                Text(String(localized: "에너지 사용량 확인 중…", bundle: .wattMac))
             } else if let apps = controller.apps {
                 if apps.isEmpty {
-                    Text("에너지를 많이 사용하는 앱 없음")
+                    Text(String(localized: "에너지를 많이 사용하는 앱 없음", bundle: .wattMac))
                 } else {
-                    Text("에너지를 많이 사용하는 앱").accessibilityAddTraits(.isHeader)
+                    Text(String(localized: "에너지를 많이 사용하는 앱", bundle: .wattMac))
+                        .accessibilityAddTraits(.isHeader)
                     ForEach(apps) { app in
                         Button {
                             controller.open(app)
@@ -26,13 +27,15 @@ struct SignificantEnergyView: View {
                             .contentShape(Rectangle())
                         }
                         .buttonStyle(.plain)
-                        .help("활성 상태 보기에서 \(app.name) 에너지 사용량 보기")
-                        .accessibilityHint("활성 상태 보기의 에너지 탭을 엽니다")
+                        .help(String(localized: "활성 상태 보기에서 \(app.name) 에너지 사용량 보기", bundle: .wattMac))
+                        .accessibilityHint(String(localized: "활성 상태 보기의 에너지 탭을 엽니다", bundle: .wattMac))
                     }
-                    if controller.openFailed { Text("활성 상태 보기를 열 수 없습니다.") }
+                    if controller.openFailed {
+                        Text(String(localized: "활성 상태 보기를 열 수 없습니다.", bundle: .wattMac))
+                    }
                 }
             } else {
-                Text("앱별 에너지 사용량을 불러올 수 없습니다.")
+                Text(String(localized: "앱별 에너지 사용량을 불러올 수 없습니다.", bundle: .wattMac))
             }
         }
         .font(.callout.weight(.medium))

@@ -29,7 +29,7 @@ struct OverviewView: View {
     private var summary: some View {
         HStack(alignment: .top, spacing: 24) {
             VStack(alignment: .leading, spacing: 18) {
-                Text("전력 공급").font(Typography.sectionTitle)
+                Text(String(localized: "전력 공급", bundle: .wattMac)).font(Typography.sectionTitle)
                 ForEach([flow.adapter, flow.battery], id: \.symbol) { metric in
                     VStack(alignment: .leading, spacing: Spacing.metricCaption) {
                         metric.caption.foregroundStyle(Ink.muted)
@@ -41,7 +41,7 @@ struct OverviewView: View {
             .frame(maxWidth: .infinity, alignment: .leading)
             Divider()
             VStack(alignment: .leading, spacing: 11) {
-                Text("소비 전력 구성").font(Typography.sectionTitle)
+                Text(String(localized: "소비 전력 구성", bundle: .wattMac)).font(Typography.sectionTitle)
                 LoadBar(flow: flow).padding(.vertical, 4)
                 ForEach(flow.loads, id: \.symbol) { load in
                     HStack {
@@ -59,7 +59,7 @@ struct OverviewView: View {
                 BatteryOverview(reading: reading).contentShape(Rectangle())
             }
             .buttonStyle(.plain)
-            .help("배터리 상세 정보")
+            .help(String(localized: "배터리 상세 정보", bundle: .wattMac))
             .frame(maxWidth: .infinity)
         }
         .fixedSize(horizontal: false, vertical: true)

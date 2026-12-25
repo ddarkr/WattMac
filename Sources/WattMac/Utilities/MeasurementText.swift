@@ -13,6 +13,7 @@ func duration(_ minutes: Int?) -> String {
     guard let minutes else { return "—" }
     let hours = minutes / 60
     let remainder = minutes % 60
-    if hours == 0 { return "\(minutes)분" }
-    return remainder == 0 ? "\(hours)시간" : "\(hours)시간 \(remainder)분"
+    if hours == 0 { return String(localized: "\(minutes)분", bundle: .wattMac) }
+    if remainder == 0 { return String(localized: "\(hours)시간", bundle: .wattMac) }
+    return String(localized: "\(hours)시간 \(remainder)분", bundle: .wattMac)
 }

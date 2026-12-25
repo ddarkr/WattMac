@@ -36,8 +36,11 @@ final class PowerModeController: ObservableObject {
         } catch {
             if daemon.status != .requiresApproval {
                 self.error = daemon.status == .notFound
-                    ? "도우미를 찾지 못했습니다. 응용 프로그램 폴더에 앱을 설치한 뒤 다시 시도하세요."
-                    : "도우미 등록 실패: \(error.localizedDescription)"
+                    ? String(
+                        localized: "도우미를 찾지 못했습니다. 응용 프로그램 폴더에 앱을 설치한 뒤 다시 시도하세요.",
+                        bundle: .wattMac
+                    )
+                    : String(localized: "도우미 등록 실패: \(error.localizedDescription)", bundle: .wattMac)
             }
         }
         status = daemon.status
@@ -54,9 +57,9 @@ final class PowerModeController: ObservableObject {
             await refresh()
             if applied == nil && status == .enabled {
                 repair = true
-                error = "도우미에 연결할 수 없습니다. 다시 등록하세요."
+                error = String(localized: "도우미에 연결할 수 없습니다. 다시 등록하세요.", bundle: .wattMac)
             } else if applied != true || settings?.current != mode {
-                error = "\(mode.title) 모드가 적용됐는지 확인할 수 없습니다."
+                error = String(localized: "\(mode.title) 모드가 적용됐는지 확인할 수 없습니다.", bundle: .wattMac)
             }
         }
     }
@@ -72,7 +75,7 @@ final class PowerModeController: ObservableObject {
         guard !Task.isCancelled else { return }
         status = service.status
         settings = result
-        error = result == nil ? "현재 전원의 에너지 모드를 읽을 수 없습니다." : nil
+        error = result == nil ? String(localized: "현재 전원의 에너지 모드를 읽을 수 없습니다.", bundle: .wattMac) : nil
         busy = false
     }
 }

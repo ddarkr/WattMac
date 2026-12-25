@@ -49,7 +49,9 @@ final class MonitorTests: XCTestCase {
         let display = MenuDisplay(
             items: restored.menuItems, styles: restored.menuStyles, reading: Reading(system: 15.5, percent: 81)
         )
-        XCTAssertEqual(display.labels, ["배터리 잔량 81%", "Mac 소비 전력 15.5 W"])
+        let percent = String(localized: "배터리 잔량", bundle: .wattMac)
+        let system = String(localized: "Mac 소비 전력", bundle: .wattMac)
+        XCTAssertEqual(display.labels, ["\(percent) \(81.formatted())%", "\(system) \(watts(15.5))"])
     }
 
     @MainActor

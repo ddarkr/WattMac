@@ -61,6 +61,8 @@ struct VerticalFlow: View {
                 .frame(height: 20)
             Text(metric.title)
                 .font(.system(size: 13, weight: .medium))
+                .lineLimit(1)
+                .minimumScaleFactor(0.75)
                 .foregroundStyle(Ink.muted)
             metric.amount(size: 16, unit: 11)
                 .padding(.horizontal, 2)
@@ -73,6 +75,7 @@ struct VerticalFlow: View {
         Text(message)
             .foregroundStyle(Ink.muted)
             .font(.callout)
+            .multilineTextAlignment(.center)
     }
 
     private func outgoing(_ flow: PowerFlow, scale: CGFloat) -> some View {
@@ -131,6 +134,7 @@ private struct SupplyBands: View {
             Group {
                 if let message = flow.inputMessage {
                     Text(message).foregroundStyle(Ink.muted).font(.callout)
+                        .multilineTextAlignment(.center)
                 } else {
                     ribbons
                 }

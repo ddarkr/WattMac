@@ -20,16 +20,15 @@ struct DashboardHistory {
         let stats = model.stats
         let energy = stats.wattHours.map { $0.formatted(.number.precision(.fractionLength(2))) + " Wh" } ?? "—"
         return HStack(spacing: overview ? Spacing.wideMetrics : Spacing.compactMetrics) {
-            PowerMetric(title: "평균", value: watts(stats.average))
-            PowerMetric(title: "최대", value: watts(stats.peak))
-            PowerMetric(title: "누적", value: energy)
+            PowerMetric(title: String(localized: "평균", bundle: .wattMac), value: watts(stats.average))
+            PowerMetric(title: String(localized: "최대", bundle: .wattMac), value: watts(stats.peak))
+            PowerMetric(title: String(localized: "누적", bundle: .wattMac), value: energy)
         }
-        .lineLimit(1)
-        .minimumScaleFactor(0.8)
+        .fixedSize()
     }
 
     var periodPicker: some View {
-        Picker("조회 기간", selection: period) {
+        Picker(String(localized: "조회 기간", bundle: .wattMac), selection: period) {
             ForEach(Period.allCases) { period in
                 Text(period.title).tag(period)
             }

@@ -1,8 +1,13 @@
-import CoreFoundation
+import Foundation
 
 struct PowerFlow {
-    static let residualNote = "Mac 소비 전력에서 측정한 부품 전력을 뺀 값입니다. "
-        + "측정하지 못한 부품의 전력과 센서별 측정 시차가 반영될 수 있습니다."
+    static let residualNote = String(
+        localized: """
+        Mac 소비 전력에서 측정한 부품 전력을 뺀 값입니다. \
+        측정하지 못한 부품의 전력과 센서별 측정 시차가 반영될 수 있습니다.
+        """,
+        bundle: .wattMac
+    )
 
     let adapter: FlowMetric
     let battery: FlowMetric
@@ -18,9 +23,11 @@ struct PowerFlow {
     var demand: CGFloat { CGFloat(mac.value ?? 0) }
     var peak: CGFloat { max(demand, supply + charge) }
     var inputMessage: String? {
-        if mac.value == nil { return "Mac 소비 전력을 확인할 수 없습니다" }
+        if mac.value == nil { return String(localized: "Mac 소비 전력을 확인할 수 없습니다", bundle: .wattMac) }
         if supply + charge > 0 { return nil }
-        return demand > 0 ? "공급 전력을 확인할 수 없습니다" : "공급 중인 전력이 없습니다"
+        return demand > 0
+            ? String(localized: "공급 전력을 확인할 수 없습니다", bundle: .wattMac)
+            : String(localized: "공급 중인 전력이 없습니다", bundle: .wattMac)
     }
 
     init(_ reading: Reading) {
@@ -50,9 +57,9 @@ struct PowerFlow {
         let other = reading.other
         loads = FlowMetric.loads(reading, other: other)
         if reading.system == nil || !loads.contains(where: { ($0.value ?? 0) > 0 }) {
-            outputMessage = "부품별 전력 분배를 확인할 수 없습니다"
+            outputMessage = String(localized: "부품별 전력 분배를 확인할 수 없습니다", bundle: .wattMac)
         } else if other == nil {
-            outputMessage = "부품별 합계가 전체 전력보다 큽니다"
+            outputMessage = String(localized: "부품별 합계가 전체 전력보다 큽니다", bundle: .wattMac)
         } else {
             outputMessage = nil
         }

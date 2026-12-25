@@ -5,10 +5,10 @@ enum MenuStyle: String, CaseIterable {
 
     var title: String {
         switch self {
-        case .symbolAndValue: "아이콘과 수치"
-        case .value: "수치만"
-        case .icon: "아이콘만"
-        case .inside: "배터리 안에 표시"
+        case .symbolAndValue: String(localized: "아이콘과 수치", bundle: .wattMac)
+        case .value: String(localized: "수치만", bundle: .wattMac)
+        case .icon: String(localized: "아이콘만", bundle: .wattMac)
+        case .inside: String(localized: "배터리 안에 표시", bundle: .wattMac)
         }
     }
 }
@@ -33,7 +33,11 @@ struct MenuDisplay {
         for metric in items {
             let value = metric.text(reading)
             let charging = metric == .percent && (reading.battery ?? 0) > 0
-            titles.append("\(metric.title) \(value)" + (charging ? ", 충전 중" : ""))
+            let title = metric.title
+            let label = charging
+                ? String(localized: "\(title) \(value), 충전 중", bundle: .wattMac)
+                : String(localized: "\(title) \(value)", bundle: .wattMac, comment: "Menu bar metric and reading")
+            titles.append(label)
             components.append(Self.component(
                 metric, style: styles[metric] ?? .symbolAndValue,
                 value: value, percent: reading.percent, charging: charging

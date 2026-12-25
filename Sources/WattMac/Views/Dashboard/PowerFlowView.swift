@@ -19,7 +19,7 @@ struct PowerFlowView: View {
                 Spacer()
                 Button(action: showDetails) {
                     HStack {
-                        Text("상세 정보")
+                        Text(String(localized: "상세 정보", bundle: .wattMac))
                         Image(systemName: "chevron.right")
                     }
                 }
@@ -30,11 +30,24 @@ struct PowerFlowView: View {
     }
 
     private var historyHeader: some View {
-        HStack(spacing: Spacing.compactMetrics) {
-            Text("소비 전력 추이").font(Typography.sectionTitle).accessibilityAddTraits(.isHeader)
-            history.statistics
-            Spacer(minLength: 0)
-            history.periodPicker
+        let title = Text(String(localized: "소비 전력 추이", bundle: .wattMac))
+            .font(Typography.sectionTitle)
+            .accessibilityAddTraits(.isHeader)
+        return ViewThatFits(in: .horizontal) {
+            HStack(spacing: Spacing.compactMetrics) {
+                title
+                history.statistics
+                Spacer(minLength: 0)
+                history.periodPicker
+            }
+            VStack(alignment: .leading, spacing: Spacing.compactMetrics) {
+                HStack {
+                    title
+                    Spacer()
+                    history.periodPicker
+                }
+                history.statistics
+            }
         }
     }
 }

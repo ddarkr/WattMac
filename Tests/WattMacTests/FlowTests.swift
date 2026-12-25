@@ -31,8 +31,9 @@ final class FlowTests: XCTestCase {
 
     func testMeasuredGapPreservesBothSidesOfTheFlow() {
         let flow = PowerFlow(Reading(connected: true, system: 42.5, input: 34.6, battery: 0, cpu: 12))
-        XCTAssertEqual(watts(flow.measuredGap), "7.9 W")
-        XCTAssertTrue(flow.mac.detail?.contains("7.9 W") == true)
+        let gap = watts(7.9)
+        XCTAssertEqual(watts(flow.measuredGap), gap)
+        XCTAssertTrue(flow.mac.detail?.contains(gap) == true)
         XCTAssertEqual(flow.supply, 34.6)
         XCTAssertEqual(flow.demand, 42.5)
         XCTAssertNil(flow.inputMessage)
@@ -111,7 +112,7 @@ final class FlowTests: XCTestCase {
         reading.dcs = nil
         XCTAssertEqual(reading.soc, 8)
         XCTAssertEqual(reading.other, 8)
-        XCTAssertEqual(PowerFlow(reading).loads.first?.title, "SoC 일부")
+        XCTAssertEqual(PowerFlow(reading).loads.first?.title, String(localized: "SoC 일부", bundle: .wattMac))
     }
 
     func testChipRemainderIsPartOfPackageNotAnAdditionalLoad() {
@@ -143,7 +144,7 @@ final class FlowTests: XCTestCase {
 
     func testResidualToleratesOnlyOverrunsBelowHalfADisplayedUnit() {
         var reading = Reading(system: 10, cpu: 8, display: 2.04)
-        XCTAssertEqual(watts(reading.other), "0.0 W")
+        XCTAssertEqual(watts(reading.other), watts(0))
         XCTAssertNil(PowerFlow(reading).outputMessage)
         reading.display = 2.05
         XCTAssertNil(reading.other)
@@ -184,8 +185,9 @@ final class FlowTests: XCTestCase {
         XCTAssertTrue(flow.mac.estimated)
         XCTAssertTrue(flow.adapter.estimated)
         XCTAssertEqual(watts(nil), "—")
-        XCTAssertEqual(watts(0), "0.0 W")
-        XCTAssertEqual(watts(-3.21), "-3.2 W")
+        let format = FloatingPointFormatStyle<Double>.number.precision(.fractionLength(1))
+        XCTAssertEqual(watts(0), 0.0.formatted(format) + " W")
+        XCTAssertEqual(watts(-3.21), (-3.2).formatted(format) + " W")
     }
 
     func testHealthUsesRealCapacities() {

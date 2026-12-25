@@ -18,7 +18,7 @@ struct BatteryIndicator: View {
         }
         .font(.headline)
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel("배터리 잔량")
+        .accessibilityLabel(String(localized: "배터리 잔량", bundle: .wattMac))
         .accessibilityValue(text)
     }
 }

@@ -1,7 +1,7 @@
 export SIGN_IDENTITY ?= -
 contents := dist/WattMac.app/Contents
 icon := Resources/WattMac.icon
-swift_inputs := Package.swift Sources Tests
+swift_inputs := Package.swift Plugins Scripts Sources Tests
 
 .PHONY: app dmg setup tools format lint analyze check clean
 
@@ -10,6 +10,7 @@ app:
 	mkdir -p $(contents)/MacOS $(contents)/Library/LaunchDaemons $(contents)/Resources
 	install -m 644 Helper/app.doda.PowerMonitor.PowerMode.plist $(contents)/Library/LaunchDaemons/
 	install -m 644 Info.plist $(contents)/Info.plist
+	xcrun xcstringstool compile --output-directory $(contents)/Resources Resources/Localizable.xcstrings
 	xcrun actool $(icon) --compile $(contents)/Resources --platform macosx --target-device mac \
 		--minimum-deployment-target 14.0 --app-icon $(basename $(notdir $(icon))) \
 		--output-partial-info-plist .build/WattMac-icon.plist --errors --warnings --output-format human-readable-text
@@ -68,8 +69,17 @@ analyze:
 		{ tail -50 "$$tmp/build.log"; exit 1; }; \
 	swiftlint analyze --strict --compiler-log-path "$$tmp/build.log" Sources Tests
 
-check: lint
+check: lint check-localizations
 	swift test -Xswiftc -warnings-as-errors
+
+.PHONY: check-localizations
+check-localizations:
+	set -eu; \
+	dir="$$(mktemp -d "$${TMPDIR:-/tmp}/WattMac.XXXXXXXX")"; \
+	trap 'rm -rf "$$dir"' EXIT; \
+	xcrun xcstringstool extract --modern-localizable-strings --all-potential-swift-keys \
+		-o "$$dir" $$(find Sources/WattMac -name '*.swift'); \
+	swift Scripts/CheckLocalizations.swift "$$dir"
 
 clean:
 	rm -rf .build dist .swiftlint-cache .swiftformat.cache

@@ -33,7 +33,8 @@ final class WindowController: NSObject, NSWindowDelegate {
     @objc func openSettings() {
         if settings == nil {
             settings = window(
-                title: "설정", size: NSSize(width: 560, height: 500), minimum: NSSize(width: 480, height: 360),
+                title: String(localized: "설정", bundle: .wattMac),
+                size: NSSize(width: 560, height: 500), minimum: NSSize(width: 480, height: 360),
                 content: SettingsView(model: model, prefs: model.prefs)
             )
         }

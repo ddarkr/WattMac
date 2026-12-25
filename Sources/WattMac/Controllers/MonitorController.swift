@@ -106,7 +106,9 @@ final class MonitorController: ObservableObject {
             refresh(force: false)
         } catch {
             guard !Task.isCancelled else { return }
-            errorMessage = "전력 기록을 저장하지 못했습니다. \(error.localizedDescription)"
+            errorMessage = String(
+                localized: "전력 기록을 저장하지 못했습니다. \(error.localizedDescription)", bundle: .wattMac
+            )
         }
         schedule()
     }
@@ -127,7 +129,9 @@ final class MonitorController: ObservableObject {
                 points = values
                 stats = summary
             case .failure(let error):
-                errorMessage = "전력 기록을 불러오지 못했습니다. \(error.localizedDescription)"
+                errorMessage = String(
+                    localized: "전력 기록을 불러오지 못했습니다. \(error.localizedDescription)", bundle: .wattMac
+                )
             }
         }
     }
@@ -143,7 +147,9 @@ final class MonitorController: ObservableObject {
                 recent = []
                 resetSelection()
             } catch {
-                errorMessage = "기록을 삭제하지 못했습니다. \(error.localizedDescription)"
+                errorMessage = String(
+                    localized: "기록을 삭제하지 못했습니다. \(error.localizedDescription)", bundle: .wattMac
+                )
             }
             clearing = false
             schedule()
@@ -158,7 +164,9 @@ final class MonitorController: ObservableObject {
                 try await history.prune(retentionDays: prefs.retentionDays)
                 refresh(force: true)
             } catch {
-                errorMessage = "보관 기간을 적용하지 못했습니다. \(error.localizedDescription)"
+                errorMessage = String(
+                    localized: "보관 기간을 적용하지 못했습니다. \(error.localizedDescription)", bundle: .wattMac
+                )
             }
         }
     }
@@ -168,7 +176,9 @@ final class MonitorController: ObservableObject {
             do {
                 try await sampler.history().export(to: url)
             } catch {
-                errorMessage = "기록을 내보내지 못했습니다. \(error.localizedDescription)"
+                errorMessage = String(
+                    localized: "기록을 내보내지 못했습니다. \(error.localizedDescription)", bundle: .wattMac
+                )
             }
         }
     }

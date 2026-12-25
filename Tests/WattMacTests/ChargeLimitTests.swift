@@ -58,30 +58,33 @@ final class ChargeLimitTests: XCTestCase {
 
     func testStatusFollowsMeasuredPowerBeforeSystemChargingFlag() {
         let policy = ChargePolicy.manual(90)
+        let discharging = String(localized: "방전 중", bundle: .wattMac)
+        let charging = String(localized: "\(90)%까지 충전 중", bundle: .wattMac)
+        let waiting = String(localized: "충전 대기 중", bundle: .wattMac)
         var reading = Reading(connected: true, isCharging: true, battery: -14.8, percent: 74)
-        XCTAssertEqual(policy.status(reading), "방전 중")
-        XCTAssertEqual(ChargePolicy.optimized.status(reading), "방전 중")
+        XCTAssertEqual(policy.status(reading), discharging)
+        XCTAssertEqual(ChargePolicy.optimized.status(reading), discharging)
         reading.isCharging = false
         reading.battery = 6.7
-        XCTAssertEqual(policy.status(reading), "90%까지 충전 중")
+        XCTAssertEqual(policy.status(reading), charging)
         reading.battery = nil
-        XCTAssertEqual(ChargePolicy.optimized.status(reading), "충전 대기 중")
+        XCTAssertEqual(ChargePolicy.optimized.status(reading), waiting)
         reading.isCharging = true
-        XCTAssertEqual(policy.status(reading), "90%까지 충전 중")
+        XCTAssertEqual(policy.status(reading), charging)
         reading.battery = 0
-        XCTAssertEqual(ChargePolicy.optimized.status(reading), "충전 대기 중")
+        XCTAssertEqual(ChargePolicy.optimized.status(reading), waiting)
     }
 
     func testChargePolicyAndFullChargeEligibility() {
         let policy = ChargePolicy.manual(90)
         var reading = Reading(connected: true, isCharging: false, battery: 0, percent: 85)
-        XCTAssertEqual(policy.status(reading), "90% 한도까지 충전됨")
+        XCTAssertEqual(policy.status(reading), String(localized: "\(90)% 한도까지 충전됨", bundle: .wattMac))
         XCTAssertTrue(policy.canChargeToFull(reading))
-        XCTAssertEqual(ChargePolicy.optimized.status(reading), "충전 대기 중")
+        XCTAssertEqual(ChargePolicy.optimized.status(reading), String(localized: "충전 대기 중", bundle: .wattMac))
         XCTAssertFalse(ChargePolicy.temporary.canChargeToFull(reading))
         reading.isCharging = true
         reading.battery = 6.7
-        XCTAssertEqual(policy.status(reading), "90%까지 충전 중")
+        XCTAssertEqual(policy.status(reading), String(localized: "\(90)%까지 충전 중", bundle: .wattMac))
         XCTAssertFalse(ChargePolicy.optimized.canChargeToFull(reading))
         reading.connected = false
         XCTAssertFalse(policy.canChargeToFull(reading))
@@ -89,7 +92,7 @@ final class ChargeLimitTests: XCTestCase {
         reading.fullyCharged = true
         reading.battery = 0
         XCTAssertFalse(policy.canChargeToFull(reading))
-        XCTAssertEqual(policy.status(reading), "완전히 충전됨")
+        XCTAssertEqual(policy.status(reading), String(localized: "완전히 충전됨", bundle: .wattMac))
     }
 }
 

@@ -29,7 +29,9 @@ final class SettingsController: ObservableObject {
                     try service.unregister()
                 }
             } catch {
-                model.errorMessage = "로그인 항목을 변경하지 못했습니다.\n\(error.localizedDescription)"
+                model.errorMessage = String(
+                    localized: "로그인 항목을 변경하지 못했습니다.\n\(error.localizedDescription)", bundle: .wattMac
+                )
             }
         }
     }
@@ -61,7 +63,9 @@ final class SettingsController: ObservableObject {
     func export() {
         let panel = NSSavePanel()
         panel.allowedContentTypes = [.commaSeparatedText]
-        panel.nameFieldStringValue = "전력 사용 기록.csv"
+        panel.nameFieldStringValue = String(
+            localized: "전력 사용 기록.csv", bundle: .wattMac, comment: "Export filename. Keep the .csv extension."
+        )
         panel.canCreateDirectories = true
         panel.begin { [model] result in
             if result == .OK, let url = panel.url { model.export(to: url) }
