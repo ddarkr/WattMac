@@ -53,7 +53,7 @@ final class WindowController: NSObject, NSWindowDelegate {
         if unified {
             window.titleVisibility = .hidden
             window.titlebarAppearsTransparent = true
-            window.toolbarStyle = .unifiedCompact
+            window.toolbarStyle = .unified
             window.toolbar = NSToolbar()
             window.titlebarSeparatorStyle = .none
         }

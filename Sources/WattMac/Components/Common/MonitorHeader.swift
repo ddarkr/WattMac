@@ -19,9 +19,6 @@ struct MonitorHeader: View {
                     Text(model.reading.connectionStatus).foregroundStyle(Ink.muted)
                 }
                 BatteryIndicator(percent: model.reading.percent, compact: compact)
-                if !compact {
-                    Divider().overlay(Ink.rule).frame(height: 16)
-                }
                 let settingsTitle = String(localized: "설정", bundle: .wattMac)
                 Button(settingsTitle, systemImage: "gearshape", action: settings)
                     .labelStyle(.iconOnly)
