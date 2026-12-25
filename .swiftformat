@@ -3,7 +3,7 @@
 --exclude .build,.swiftpm,.build-cache,DerivedData,dist
 --indent 4
 --max-width 120
---import-grouping alpha
+--import-grouping alpha,testable-last
 
 --rules duplicateImports,sortImports,indent,wrap,wrapArguments,braces,spaceAroundBraces,spaceAroundBrackets,spaceAroundGenerics,spaceAroundOperators,spaceAroundParens,spaceInsideBraces,spaceInsideBrackets,spaceInsideGenerics,spaceInsideParens,consecutiveBlankLines,consecutiveSpaces,linebreaks,linebreakAtEndOfFile,trailingSpace
 --lint-only unusedPrivateDeclarations

@@ -252,8 +252,8 @@ private enum CLPC {
         defer { IOObjectRelease(service) }
         var driver: UInt64 = 0
         guard IORegistryEntryGetRegistryEntryID(service, &driver) == KERN_SUCCESS,
-              let bundle = IORegistryEntryCreateCFProperty(service, "CFBundleIdentifier" as CFString, nil, 0)?
-              .takeRetainedValue() as? String,
+              let property = IORegistryEntryCreateCFProperty(service, "CFBundleIdentifier" as CFString, nil, 0),
+              let bundle = property.takeRetainedValue() as? String,
               bundle.hasPrefix("com.apple.driver."),
               let ids = keys[String(bundle.dropFirst("com.apple.driver.".count))]
         else { return [] }
