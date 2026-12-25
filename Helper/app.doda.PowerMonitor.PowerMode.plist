@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>app.doda.PowerMonitor.PowerMode</string>
+    <key>BundleProgram</key>
+    <string>Contents/MacOS/WattMac</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>WattMac</string>
+        <string>--power-mode-daemon</string>
+    </array>
+    <key>UserName</key>
+    <string>root</string>
+    <key>MachServices</key>
+    <dict>
+        <key>app.doda.PowerMonitor.PowerMode</key>
+        <true/>
+    </dict>
+</dict>
+</plist>
