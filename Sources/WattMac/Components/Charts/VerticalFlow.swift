@@ -59,11 +59,21 @@ struct VerticalFlow: View {
                 .font(.system(size: 16, weight: .medium))
                 .foregroundStyle(metric.value == nil ? Ink.muted : metric.color)
                 .frame(height: 20)
-            Text(metric.title)
-                .font(.system(size: 13, weight: .medium))
-                .lineLimit(1)
-                .minimumScaleFactor(0.75)
-                .foregroundStyle(Ink.muted)
+            Group {
+                if let compactTitle = metric.compactTitle {
+                    ViewThatFits(in: .horizontal) {
+                        Text(metric.title)
+                        Text(compactTitle)
+                    }
+                } else {
+                    Text(metric.title)
+                }
+            }
+            .font(.system(size: 13, weight: .medium))
+            .lineLimit(1)
+            .minimumScaleFactor(0.75)
+            .foregroundStyle(Ink.muted)
+            .padding(.horizontal, 4)
             metric.amount(size: 16, unit: 11)
                 .padding(.horizontal, 2)
         }

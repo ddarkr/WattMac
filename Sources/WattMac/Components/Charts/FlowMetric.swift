@@ -2,6 +2,7 @@ import SwiftUI
 
 struct FlowMetric {
     let title: String
+    var compactTitle: String?
     let symbol: String
     let color: Color
     let value: Double?
@@ -115,6 +116,7 @@ extension FlowMetric {
             ),
             FlowMetric(
                 title: String(localized: "내장 화면", bundle: .wattMac),
+                compactTitle: String(localized: "화면", bundle: .wattMac),
                 symbol: "display", color: Ink.display, value: reading.display
             ),
             FlowMetric(title: "USB", symbol: "cable.connector", color: Ink.usb, value: reading.usb),

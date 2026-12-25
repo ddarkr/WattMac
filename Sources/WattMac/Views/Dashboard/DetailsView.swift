@@ -35,11 +35,21 @@ struct DetailsView: View {
         _ title: String, _ symbol: String, _ color: Color, _ note: String, @ViewBuilder content: () -> some View
     ) -> some View {
         VStack(alignment: .leading, spacing: 14) {
-            HStack {
+            let heading = HStack {
                 Image(systemName: symbol).foregroundStyle(color).frame(width: 22)
                 Text(title).font(Typography.sectionTitle).accessibilityAddTraits(.isHeader)
-                Spacer()
-                Text(note).font(Typography.annotation).foregroundStyle(Ink.muted)
+            }
+            let detail = Text(note).font(Typography.annotation).foregroundStyle(Ink.muted)
+            ViewThatFits(in: .horizontal) {
+                HStack {
+                    heading
+                    Spacer(minLength: 12)
+                    detail
+                }
+                VStack(alignment: .leading, spacing: Spacing.metricCaption) {
+                    heading
+                    detail
+                }
             }
             content()
         }
@@ -49,16 +59,19 @@ struct DetailsView: View {
 
     private var battery: some View {
         panel(String(localized: "배터리", bundle: .wattMac), flow.battery.symbol, Ink.charge, reading.batteryStatus) {
-            HStack(alignment: .bottom, spacing: 6) {
+            HStack(alignment: .lastTextBaseline, spacing: 0) {
                 summary(
                     String(localized: "잔량", bundle: .wattMac),
                     MenuMetric.percent.text(reading), color: Ink.charge
                 )
+                Spacer(minLength: 8)
                 summary(
                     String(localized: "최대 용량", bundle: .wattMac),
                     measurement(reading.health, unit: "%", decimals: 0)
                 )
+                Spacer(minLength: 8)
                 summary(String(localized: "온도", bundle: .wattMac), MenuMetric.temperature.text(reading))
+                Spacer(minLength: 8)
                 summary(
                     String(localized: "사이클", bundle: .wattMac),
                     reading.cycles.map { String(localized: "\($0.formatted())회", bundle: .wattMac) } ?? "—"
@@ -83,7 +96,6 @@ struct DetailsView: View {
             Text(value).font(.system(size: 20, weight: .semibold)).foregroundStyle(color)
                 .fixedSize(horizontal: true, vertical: false)
         }
-        .frame(maxWidth: .infinity, alignment: .leading)
         .accessibilityElement(children: .combine)
     }
 
@@ -109,21 +121,37 @@ struct DetailsView: View {
                     .help(String(localized: "Mac과 어댑터가 연결할 때 정한 최대 출력입니다.", bundle: .wattMac))
             }
             Meter(value: flow.adapter.value, maximum: reading.ratedWatts, color: Ink.input)
-            HStack(spacing: 24) {
-                metricRow(
-                    String(localized: "입력 전압", bundle: .wattMac),
-                    measurement(reading.inputVolts, unit: " V", decimals: 2)
-                )
-                metricRow(
-                    String(localized: "입력 전류", bundle: .wattMac),
-                    measurement(reading.inputAmps, unit: " A", decimals: 2)
-                )
-            }
-            HStack(spacing: 24) {
-                metricRow(String(localized: "배터리 전력", bundle: .wattMac), MenuMetric.battery.text(reading))
-                    .help(String(localized: "+ 충전, − 방전", bundle: .wattMac))
-                metricRow(String(localized: "Mac 소비 전력", bundle: .wattMac), MenuMetric.system.text(reading))
-                    .flowDescription(flow.mac)
+            let voltage = metricRow(
+                String(localized: "입력 전압", bundle: .wattMac),
+                measurement(reading.inputVolts, unit: " V", decimals: 2)
+            )
+            let current = metricRow(
+                String(localized: "입력 전류", bundle: .wattMac),
+                measurement(reading.inputAmps, unit: " A", decimals: 2)
+            )
+            let batteryPower = metricRow(
+                String(localized: "배터리 전력", bundle: .wattMac), MenuMetric.battery.text(reading)
+            )
+            .help(String(localized: "+ 충전, − 방전", bundle: .wattMac))
+            let macPower = metricRow(flow.mac.title, MenuMetric.system.text(reading))
+                .flowDescription(flow.mac)
+            ViewThatFits(in: .horizontal) {
+                Grid(horizontalSpacing: 24, verticalSpacing: 14) {
+                    GridRow(alignment: .firstTextBaseline) {
+                        voltage
+                        current
+                    }
+                    GridRow(alignment: .firstTextBaseline) {
+                        batteryPower
+                        macPower
+                    }
+                }
+                VStack(spacing: 8) {
+                    voltage
+                    current
+                    batteryPower
+                    macPower
+                }
             }
         }
     }
@@ -140,19 +168,13 @@ struct DetailsView: View {
             String(localized: "전체 \(MenuMetric.system.text(reading))", bundle: .wattMac)
         ) {
             LoadBar(flow: flow)
-            HStack(alignment: .bottom, spacing: 4) {
-                ForEach(flow.loads, id: \.symbol) { load in
-                    VStack(alignment: .leading, spacing: Spacing.metricCaption) {
-                        HStack(spacing: 6) {
-                            Circle().fill(load.value == nil ? Ink.muted : load.color).frame(width: 8, height: 8)
-                            Text(load.title)
-                                .font(Typography.annotation)
-                                .foregroundStyle(Ink.muted)
-                        }
-                        load.amount(size: 16, unit: 12)
-                    }
-                    .frame(maxWidth: .infinity, alignment: .leading)
-                    .flowDescription(load)
+            ViewThatFits(in: .horizontal) {
+                HStack(alignment: .lastTextBaseline, spacing: 8) {
+                    loadMetrics(flow.loads[...])
+                }
+                Grid(horizontalSpacing: 16, verticalSpacing: 10) {
+                    GridRow(alignment: .lastTextBaseline) { loadMetrics(flow.loads.prefix(2)) }
+                    GridRow(alignment: .lastTextBaseline) { loadMetrics(flow.loads.dropFirst(2)) }
                 }
             }
             Divider()
@@ -177,6 +199,21 @@ struct DetailsView: View {
             ))
             .font(Typography.annotation).foregroundStyle(Ink.muted)
             .help(PowerFlow.residualNote)
+        }
+    }
+
+    private func loadMetrics(_ loads: ArraySlice<FlowMetric>) -> some View {
+        ForEach(loads, id: \.symbol) { load in
+            VStack(alignment: .leading, spacing: Spacing.metricCaption) {
+                HStack(spacing: 6) {
+                    Circle().fill(load.value == nil ? Ink.muted : load.color).frame(width: 8, height: 8)
+                    Text(load.title).font(Typography.annotation).foregroundStyle(Ink.muted)
+                }
+                load.amount(size: 16, unit: 12)
+            }
+            .fixedSize()
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .flowDescription(load)
         }
     }
 

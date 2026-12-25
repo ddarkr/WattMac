@@ -663,7 +663,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Macの消費電力を確認できません"
+            "value" : "Macの消\u2060費\u2060電\u2060力\u2060は不\u2060明\u2060で\u2060す"
           }
         }
       }
@@ -703,7 +703,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "SoC (Partial)"
+            "value" : "Partial SoC"
           }
         },
         "ja" : {
@@ -916,7 +916,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "供給電力を確認できません"
+            "value" : "供\u2060給\u2060電\u2060力\u2060は不\u2060明\u2060で\u2060す"
           }
         }
       }
@@ -939,7 +939,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "電力は供給されていません"
+            "value" : "電力供給なし"
           }
         }
       }
@@ -2135,7 +2135,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "部品別の消費電力を確認できません"
+            "value" : "部品別の消\u2060費\u2060電\u2060力\u2060は不\u2060明\u2060で\u2060す"
           }
         }
       }
@@ -2181,7 +2181,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "各部品の合計がMacの消費電力を超えています"
+            "value" : "各部品の合\u2060計\u2060がMac\u2060の消\u2060費\u2060電\u2060力\u2060を上\u2060回\u2060り\u2060ま\u2060す"
           }
         }
       }
@@ -4482,6 +4482,29 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "現在、CPU使用率を表示できるアプリはありません。"
+          }
+        }
+      }
+    },
+    "화면" : {
+      "comment" : "VerticalFlow.swift — 팝오버에서 내장 화면의 소비 전력을 나타내는 짧은 이름입니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "화면"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Display"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "内蔵画面"
           }
         }
       }
