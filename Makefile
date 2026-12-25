@@ -3,7 +3,7 @@ contents := dist/WattMac.app/Contents
 icon := Resources/WattMac.icon
 swift_inputs := Package.swift Plugins Scripts Sources Tests
 
-.PHONY: app dmg setup tools format lint analyze check clean
+.PHONY: app dmg setup tools format lint analyze check previews clean
 
 app:
 	swift build -c release --product WattMac
@@ -80,6 +80,12 @@ check-localizations:
 	xcrun xcstringstool extract --modern-localizable-strings --all-potential-swift-keys \
 		-o "$$dir" $$(find Sources/WattMac -name '*.swift'); \
 	swift Scripts/CheckLocalizations.swift "$$dir"
+
+previews: Docs/Dashboard.png Docs/Popover.png Docs/MenuBar.png \
+          Docs/Dashboard.en.png Docs/Popover.en.png Docs/MenuBar.en.png Resources/Brand/B6-Champagne-Dark.svg
+	rsvg-convert --accept-language en Docs/Overview.svg -o Docs/Overview.en.png
+	rsvg-convert --accept-language ko Docs/Overview.svg -o Docs/Overview.png
+	rsvg-convert Resources/Brand/SocialPreview.svg -o Docs/SocialPreview.png
 
 clean:
 	rm -rf .build dist .swiftlint-cache .swiftformat.cache

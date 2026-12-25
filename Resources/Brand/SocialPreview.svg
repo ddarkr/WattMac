@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640"
+     font-family="SF Pro Display, Helvetica Neue, sans-serif">
+  <title>WattMac social preview</title>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#101e33"/><stop offset="1" stop-color="#08111f"/>
+    </linearGradient>
+    <radialGradient id="purple">
+      <stop stop-color="#4b479c" stop-opacity=".35"/><stop offset="1" stop-color="#4b479c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sea">
+      <stop stop-color="#076074" stop-opacity=".35"/><stop offset="1" stop-color="#076074" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ink">
+      <stop stop-color="#3b4970" stop-opacity=".35"/><stop offset="1" stop-color="#3b4970" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="adapter" x2="0" y2="1">
+      <stop stop-color="#9994ff"/><stop offset="1" stop-color="#42dec9"/>
+    </linearGradient>
+    <linearGradient id="battery" x2="0" y2="1">
+      <stop stop-color="#ffc46e"/><stop offset="1" stop-color="#58dfcc"/>
+    </linearGradient>
+    <linearGradient id="chip" x2="0" y2="1">
+      <stop stop-color="#42dec9"/><stop offset="1" stop-color="#34bbb9"/>
+    </linearGradient>
+    <linearGradient id="display" x2="0" y2="1">
+      <stop stop-color="#42dec9"/><stop offset="1" stop-color="#68c7ff"/>
+    </linearGradient>
+    <linearGradient id="usb" x2="0" y2="1">
+      <stop stop-color="#42dec9"/><stop offset="1" stop-color="#bba0ff"/>
+    </linearGradient>
+    <linearGradient id="other" x2="0" y2="1">
+      <stop stop-color="#42dec9"/><stop offset="1" stop-color="#91adcc"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="640" fill="url(#background)"/>
+  <ellipse fill="url(#purple)" cx="902" cy="-70" rx="590" ry="508"/>
+  <ellipse fill="url(#sea)" cx="882" cy="610" rx="660" ry="450"/>
+  <ellipse fill="url(#ink)" cx="-90" cy="250" rx="640" ry="610"/>
+
+  <!-- Edit the two lines and sample reading here. Render with make previews. -->
+  <image id="wordmark" href="B6-Champagne-Dark.svg" x="84" y="210" width="512.64" height="93.44"/>
+  <g id="tagline" font-size="46" font-weight="500" letter-spacing="-1" fill="#d8e5f5">
+    <text x="88" y="371">Real-time power flow</text>
+    <text x="88" y="426">for macOS</text>
+  </g>
+  <text id="reading" x="899" y="345" text-anchor="middle" fill="#f5fbff" font-size="73"
+        font-weight="650" letter-spacing="-2">73.2<tspan font-size="44" dx="12" fill="#afc1d8" font-weight="500">W</tspan></text>
+
+  <g id="ribbons" fill-opacity=".82">
+    <path fill="url(#adapter)" d="M709 131 C709 198.08 800 192.92 800 260h156 C956 192.92 865 198.08 865 131Z"/>
+    <path fill="url(#battery)" d="M1060 131 C1060 198.08 956 192.92 956 260h40 C996 192.92 1100 198.08 1100 131Z"/>
+    <path fill="url(#chip)" d="M800 380 C800 446.56 641 441.44 641 508h130 C771 441.44 930 446.56 930 380Z"/>
+    <path fill="url(#display)" d="M930 380 C930 446.56 851 441.44 851 508h6 C857 441.44 936 446.56 936 380Z"/>
+    <path fill="url(#usb)" d="M936 380 C936 446.56 981 441.44 981 508h2 C983 441.44 938 446.56 938 380Z"/>
+    <path fill="url(#other)" d="M938 380 C938 446.56 1083 441.44 1083 508h58 C1141 441.44 996 446.56 996 380Z"/>
+  </g>
+  <g id="endpoints">
+    <rect x="709" y="127" width="156" height="8" rx="4" fill="#bcbaff"/>
+    <rect x="1060" y="127" width="40" height="8" rx="4" fill="#ffd28a"/>
+    <rect x="800" y="256" width="196" height="8" rx="4" fill="#66ebd7"/>
+    <rect x="800" y="376" width="196" height="8" rx="4" fill="#66ebd7"/>
+    <rect x="641" y="504" width="130" height="8" rx="4" fill="#65e5dc"/>
+    <rect x="849.5" y="504" width="9" height="8" rx="4" fill="#82d2ff"/>
+    <rect x="978" y="504" width="8" height="8" rx="4" fill="#d6bdff"/>
+    <rect x="1083" y="504" width="58" height="8" rx="4" fill="#afc9e3"/>
+  </g>
+  <g id="icons" fill="none" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round">
+    <path transform="translate(787 88)" stroke="#bcbaff" d="M-9 -18v12m18 0v-12M-16 -6h32v6q0 14-16 14T-16 0Z M0 14v7"/>
+    <g transform="translate(1080 88)" stroke="#ffd28a">
+      <rect x="-23" y="-12" width="42" height="24" rx="6"/>
+      <path d="M25 -3v6"/>
+      <rect x="-17" y="-6" width="24" height="12" rx="2" fill="#ffd28a" stroke="none"/>
+    </g>
+    <g transform="translate(706 552)" stroke="#65e5dc" stroke-width="3">
+      <rect x="-15" y="-15" width="30" height="30" rx="5" stroke-width="4.6"/>
+      <rect x="-7" y="-7" width="14" height="14" rx="1"/>
+      <path id="pins" d="M-9 -20v5M0 -20v5M9 -20v5"/>
+      <use href="#pins" transform="rotate(90)"/>
+      <use href="#pins" transform="rotate(180)"/>
+      <use href="#pins" transform="rotate(270)"/>
+    </g>
+    <g transform="translate(854 552)" stroke="#82d2ff">
+      <rect x="-21" y="-15" width="42" height="27" rx="4"/>
+      <path d="M0 12v6m-9 0h18"/>
+    </g>
+    <path transform="translate(982 552)" stroke="#d6bdff" d="M-9 -11h18v13q0 5-5 5h-8q-5 0-5-5Z M-6 -11v-9h12v9M0 7v14"/>
+    <g transform="translate(1112 552)" stroke="#afc9e3" stroke-width="3.6">
+      <rect x="-16" y="-16" width="13" height="13" rx="3"/>
+      <rect x="-16" y="3" width="13" height="13" rx="3"/>
+      <rect x="3" y="-16" width="13" height="13" rx="3"/>
+      <rect x="3" y="3" width="13" height="13" rx="3"/>
+    </g>
+  </g>
+</svg>
