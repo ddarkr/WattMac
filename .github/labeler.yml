@@ -1,0 +1,36 @@
+documentation:
+  - changed-files:
+      - any-glob-to-any-file: ['*.md', 'Docs/**', 'LICENSE', '.github/**/*.md', '.github/ISSUE_TEMPLATE/**']
+ci:
+  - changed-files:
+      - any-glob-to-any-file: ['.github/workflows/**', '.github/*.yml', 'Makefile', '.githooks/**']
+dependencies:
+  - changed-files:
+      - any-glob-to-any-file: ['Package.swift', 'Package.resolved', '.github/dependabot.yml']
+localization:
+  - changed-files:
+      - any-glob-to-any-file: ['Resources/*.xcstrings', 'Plugins/CompileCatalog/**', 'Scripts/CheckLocalizations.swift', '**/Localization*.swift']
+ui:
+  - changed-files:
+      - any-glob-to-any-file: ['Sources/WattMac/{Views,Components,DesignSystem}/**', 'Resources/WattMac.icon/**']
+menu-bar:
+  - changed-files:
+      - any-glob-to-any-file: ['**/MenuBarController.swift', '**/MenuDisplay.swift', '**/Popover/**', '**/PopoverActions.swift']
+dashboard:
+  - changed-files:
+      - any-glob-to-any-file: ['**/Dashboard/**', '**/Charts/**', '**/HistoryController.swift']
+power-monitoring:
+  - changed-files:
+      - any-glob-to-any-file: ['Sources/WattMac/Services/Power/**', '**/{Reading*,PowerFlow*,PowerStats,SamplingState,MonitorController}.swift', '**/{Energy,Flow,Monitor,PowerReader}Tests.swift']
+battery:
+  - changed-files:
+      - any-glob-to-any-file: ['Sources/WattMac/{Components,Services}/Battery/**', '**/Charge*.swift']
+charging:
+  - changed-files:
+      - any-glob-to-any-file: ['**/Charge*.swift', '**/SmartChargeClient.swift']
+helper:
+  - changed-files:
+      - any-glob-to-any-file: ['Helper/**', '**/PowerMode*.swift']
+permissions:
+  - changed-files:
+      - any-glob-to-any-file: ['Helper/**', '**/PowerModeDaemon.swift', '**/PowerModeService.swift']
