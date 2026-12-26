@@ -19,11 +19,25 @@
   <a href="Docs/Dashboard.png">대시보드</a> · <a href="Docs/Popover.png">팝오버</a>
 </p>
 
+[![CI](https://github.com/ddarkr/WattMac/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ddarkr/WattMac/actions/workflows/ci.yml)
+[![최신 릴리스](https://img.shields.io/github/v/release/ddarkr/WattMac)](https://github.com/ddarkr/WattMac/releases/latest)
+[![MIT 라이선스](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 WattMac을 클릭하면 어댑터, 배터리, Mac 사이의 전력 흐름이 보입니다. 대시보드나 설정을 열려면 우클릭하세요.
 
 WattMac은 Mac의 선호 언어에 따라 한국어, 영어, 일본어로 표시됩니다. WattMac에서만 다른 언어를 쓰려면 시스템 설정 → 일반 → 언어 및 지역 → 응용 프로그램에서 설정하세요.
 
-## 빌드와 실행
+## 설치
+
+[최신 DMG](https://github.com/ddarkr/WattMac/releases/latest)를 열고 WattMac을 응용 프로그램 폴더로 드래그하세요. 현재 배포본은 임시 서명(ad-hoc)만 적용했고 Apple 공증을 받지 않아 macOS가 첫 실행을 차단할 수 있습니다.
+
+| 기능 | 사용 조건 |
+| --- | --- |
+| 다운로드한 앱 | Apple Silicon MacBook, macOS 14 이상 |
+| 충전 한도·일회성 완전 충전 | 해당 기능을 지원하는 Apple Silicon MacBook, macOS 26.4 이상 |
+| 에너지 모드 변경 | 지원 기종, `/Applications`에 설치, 관리자 승인 |
+
+## 소스에서 빌드
 
 macOS 14 이상과 Xcode 26 이상이 필요합니다. Command Line Tools만으로는 빌드할 수 없습니다.
 
@@ -35,7 +49,7 @@ open dist/WattMac.app
 <details>
 <summary>배터리 설정과 권한</summary>
 
-충전 한도를 지원하는 Apple Silicon Mac(macOS 26.4 이상)에서는 슬라이더로 한도를 조절할 수 있습니다. ‘지금 완전히 충전’을 누르면 이번에만 100%까지 충전합니다.
+슬라이더로 충전 한도를 조절하세요. ‘지금 완전히 충전’을 누르면 이번에만 100%까지 충전합니다.
 
 관리자 승인은 에너지 모드를 바꿀 때만 필요합니다. `WattMac.app`을 `/Applications`로 옮겨 실행한 뒤 ‘모드 변경 허용…’을 누르세요. 시스템 설정 → 일반 → 로그인 항목 및 확장 프로그램에서 도우미를 승인하거나 권한을 해제할 수 있습니다.
 
@@ -43,11 +57,6 @@ open dist/WattMac.app
 
 </details>
 
-<details>
-<summary>개발과 이미지 갱신</summary>
+## 기여하기
 
-`make setup`으로 개발 도구를 설치하세요. `make check`는 포맷 검사와 린트, 번역 검사, 테스트를 실행하고 `make dmg`는 디스크 이미지를 만듭니다.
-
-스크린샷은 같은 비율로 교체하세요. 한국어판과 영문판은 [화면 배치](Docs/Overview.svg)를 공유합니다. `librsvg`를 설치하고 `make previews`를 실행하면 두 언어의 대표 이미지와 [공유용 썸네일](Resources/Brand/SocialPreview.svg)이 갱신됩니다.
-
-</details>
+[버그 신고·기능 제안](https://github.com/ddarkr/WattMac/issues/new/choose) · [개발 가이드](CONTRIBUTING.md) · [행동 규범](CODE_OF_CONDUCT.md) · [취약점 비공개 신고](SECURITY.md) · [MIT 라이선스](LICENSE)

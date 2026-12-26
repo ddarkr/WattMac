@@ -1,0 +1,59 @@
+name: Power and battery report
+description: Report unexpected readings, charging behavior or hardware compatibility issues.
+labels: [bug, power-monitoring]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        English, 한국어, 日本語 welcome. [Search existing issues](https://github.com/ddarkr/WattMac/issues?q=is%3Aissue) first.
+        Remove serial numbers, usernames and private data from attachments. [Report vulnerabilities privately](https://github.com/ddarkr/WattMac/security/advisories/new).
+  - type: input
+    id: version
+    attributes:
+      label: WattMac version and installation method
+      placeholder: v1.0 from the release DMG, or a source commit
+    validations:
+      required: true
+  - type: input
+    id: mac
+    attributes:
+      label: Mac model, chip and macOS version
+      placeholder: MacBook Air, M3, macOS 26.4
+    validations:
+      required: true
+  - type: dropdown
+    id: supply
+    attributes:
+      label: Power source when the problem occurred
+      options:
+        - Battery only
+        - Adapter connected directly
+        - Dock or display connected
+        - Switching power sources
+        - Other or unknown
+    validations:
+      required: true
+  - type: input
+    id: conditions
+    attributes:
+      label: Adapter rating, battery level, charge limit and charging state (if known)
+      placeholder: 67 W adapter, 78% battery, 80% limit, discharging
+  - type: textarea
+    id: readings
+    attributes:
+      label: What did WattMac show, and what did you expect?
+      description: Include units and the affected screen. If comparing readings, name the other tool or meter and what it measured.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: When does this happen?
+      description: Describe how to reproduce it, including any sleep, wake or power source changes.
+    validations:
+      required: true
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Screenshots or relevant log excerpts
+      description: Attach only the part that shows the problem. Do not upload your history database.

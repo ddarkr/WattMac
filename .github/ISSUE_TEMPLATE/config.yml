@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Search existing issues
+    url: https://github.com/ddarkr/WattMac/issues?q=is%3Aissue
+    about: Check open and closed reports for an answer or a workaround.
+  - name: Installation and usage
+    url: https://github.com/ddarkr/WattMac#readme
+    about: Check system requirements, battery settings and permissions.
+  - name: Report a security vulnerability privately
+    url: https://github.com/ddarkr/WattMac/security/advisories/new
+    about: Send sensitive reports directly to the maintainer instead of opening an issue.
