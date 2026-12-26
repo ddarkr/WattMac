@@ -1,0 +1,41 @@
+name: Bug report
+description: Report a crash, display problem or unexpected app behavior.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        English, 한국어, 日本語 welcome. [Search existing issues](https://github.com/ddarkr/WattMac/issues?q=is%3Aissue) first.
+        Remove serial numbers, usernames and private data from attachments. [Report vulnerabilities privately](https://github.com/ddarkr/WattMac/security/advisories/new).
+  - type: input
+    id: version
+    attributes:
+      label: WattMac version and installation method
+      placeholder: v1.0 from the release DMG, or a source commit
+    validations:
+      required: true
+  - type: input
+    id: mac
+    attributes:
+      label: Mac model, chip and macOS version
+      placeholder: MacBook Air, M3, macOS 26.4
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce the problem?
+      description: Include any settings that matter. For intermittent problems, tell us when you noticed it.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Screenshots or relevant log excerpts
+      description: Attach only the part that shows the problem. Do not upload your history database.

@@ -1,0 +1,25 @@
+name: Feature request
+description: Suggest a new feature or an improvement to WattMac.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        English, 한국어, 日本語 welcome. [Search existing issues](https://github.com/ddarkr/WattMac/issues?q=is%3Aissue) first.
+        Remove serial numbers, usernames and private data from attachments. [Report vulnerabilities privately](https://github.com/ddarkr/WattMac/security/advisories/new).
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do, and what gets in the way?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: How would you like WattMac to behave?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives, examples or screenshots

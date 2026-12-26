@@ -10,6 +10,7 @@ app:
 	mkdir -p $(contents)/MacOS $(contents)/Library/LaunchDaemons $(contents)/Resources
 	install -m 644 Helper/app.doda.PowerMonitor.PowerMode.plist $(contents)/Library/LaunchDaemons/
 	install -m 644 Info.plist $(contents)/Info.plist
+	install -m 644 LICENSE $(contents)/Resources/
 	xcrun xcstringstool compile --output-directory $(contents)/Resources Resources/Localizable.xcstrings
 	xcrun actool $(icon) --compile $(contents)/Resources --platform macosx --target-device mac \
 		--minimum-deployment-target 14.0 --app-icon $(basename $(notdir $(icon))) \
