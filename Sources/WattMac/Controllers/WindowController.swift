@@ -34,7 +34,7 @@ final class WindowController: NSObject, NSWindowDelegate {
         if settings == nil {
             settings = window(
                 title: String(localized: "설정", bundle: .wattMac),
-                size: NSSize(width: 560, height: 500), minimum: NSSize(width: 480, height: 360),
+                size: NSSize(width: 738, height: 552), minimum: NSSize(width: 674, height: 400),
                 content: SettingsView(model: model, prefs: model.prefs)
             )
         }
@@ -44,18 +44,19 @@ final class WindowController: NSObject, NSWindowDelegate {
     private func window(
         title: String, size: NSSize, minimum: NSSize, unified: Bool = false, content: some View
     ) -> NSWindow {
-        var style: NSWindow.StyleMask = [.titled, .closable, .miniaturizable, .resizable]
-        if unified { style.insert(.fullSizeContentView) }
+        let style: NSWindow.StyleMask = [.titled, .closable, .miniaturizable, .resizable, .fullSizeContentView]
         let window = NSWindow(
             contentRect: NSRect(origin: .zero, size: size),
             styleMask: style, backing: .buffered, defer: false
         )
+        window.titleVisibility = .hidden
+        window.titlebarAppearsTransparent = true
+        window.titlebarSeparatorStyle = .none
         if unified {
-            window.titleVisibility = .hidden
-            window.titlebarAppearsTransparent = true
             window.toolbarStyle = .unified
             window.toolbar = NSToolbar()
-            window.titlebarSeparatorStyle = .none
+        } else {
+            window.isMovableByWindowBackground = true
         }
         window.title = title
         window.isReleasedWhenClosed = false

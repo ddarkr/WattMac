@@ -1,10 +1,25 @@
 import SwiftUI
 
 struct SettingsView: View {
+    private enum Pane {
+        case menuBar, popover, general, history
+
+        var title: String {
+            switch self {
+            case .menuBar: String(localized: "메뉴 막대", bundle: .wattMac)
+            case .popover: String(localized: "클릭 시 표시", bundle: .wattMac)
+            case .general: String(localized: "일반", bundle: .wattMac)
+            case .history: String(localized: "전력 사용 기록", bundle: .wattMac)
+            }
+        }
+    }
+
     @ObservedObject var model: MonitorController
     @ObservedObject var prefs: Preferences
     @StateObject private var settings: SettingsController
+    @State private var pane = Pane.menuBar
     @State private var confirmClear = false
+    @Environment(\.accessibilityReduceTransparency) private var reduceTransparency
 
     init(model: MonitorController, prefs: Preferences) {
         self.model = model
@@ -13,25 +28,32 @@ struct SettingsView: View {
     }
 
     var body: some View {
-        Form {
-            general
-            menuBar
-            Section(String(localized: "팝오버", bundle: .wattMac)) {
-                Toggle(String(localized: "전원 공급원 및 충전 상태", bundle: .wattMac), isOn: $prefs.showPowerStatus)
-                Toggle(String(localized: "‘지금 완전히 충전’ 버튼 표시", bundle: .wattMac), isOn: $prefs.showFullCharge)
-                Toggle(String(localized: "에너지 모드", bundle: .wattMac), isOn: $prefs.showPowerMode)
-                Toggle(String(localized: "전력 흐름도", bundle: .wattMac), isOn: $prefs.showFlow)
-                Toggle(String(localized: "최근 15분 소비 전력 그래프", bundle: .wattMac), isOn: $prefs.showGraph)
-                Toggle(String(localized: "배터리 상세 정보", bundle: .wattMac), isOn: $prefs.showBattery)
-                Toggle(String(localized: "많은 에너지를 사용하는 앱", bundle: .wattMac), isOn: $prefs.showEnergyApps)
-                Toggle(String(localized: "배터리 설정 바로가기", bundle: .wattMac), isOn: $prefs.showBatterySettings)
+        HStack(spacing: 0) {
+            sidebar
+            Divider()
+            ScrollView {
+                VStack(alignment: .leading, spacing: 0) {
+                    Text(pane.title)
+                        .font(.system(size: 21, weight: .bold))
+                        .accessibilityAddTraits(.isHeader)
+                        .padding(.bottom, 19)
+                    switch pane {
+                    case .menuBar: MenuBarSettings(model: model, prefs: prefs, settings: settings)
+                    case .popover: PopoverSettings(prefs: prefs)
+                    case .general: general
+                    case .history: history
+                    }
+                }
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .padding(.horizontal, 27)
+                .padding(.bottom, 28)
             }
-            history
+            .id(pane)
+            .padding(.top, 28)
+            .background(Ink.dashboard)
         }
-        .formStyle(.grouped)
-        .toggleStyle(.switch)
+        .ignoresSafeArea(.container, edges: .top)
         .tint(Ink.use)
-        .frame(minWidth: 480, idealWidth: 560, idealHeight: 500)
         .onReceive(settings.windowBecameKey) { _ in
             settings.refreshLoginStatus()
         }
@@ -48,140 +70,189 @@ struct SettingsView: View {
         }
     }
 
+    private var sidebar: some View {
+        VStack(alignment: .leading, spacing: 0) {
+            HStack(spacing: 9) {
+                Image(nsImage: NSApp.applicationIconImage)
+                    .resizable()
+                    .frame(width: 36, height: 36)
+                    .accessibilityHidden(true)
+                Text("WattMac")
+                    .font(.system(size: 17, weight: .bold))
+            }
+            .padding(.leading, 7)
+            sidebarHeading(String(localized: "화면 구성", bundle: .wattMac))
+            navigationButton(.menuBar, symbol: "menubar.rectangle")
+            navigationButton(.popover, symbol: "macwindow")
+            sidebarHeading(String(localized: "앱 관리", bundle: .wattMac))
+            navigationButton(.general, symbol: "gearshape")
+            navigationButton(.history, symbol: "clock.arrow.circlepath")
+            Spacer(minLength: 0)
+        }
+        .padding(.horizontal, 12)
+        .padding(.top, 45)
+        .frame(width: 190)
+        .background {
+            if reduceTransparency {
+                Color(nsColor: .windowBackgroundColor)
+            } else {
+                SidebarMaterial()
+            }
+        }
+    }
+
+    private func sidebarHeading(_ title: String) -> some View {
+        Text(title)
+            .font(.system(size: 11, weight: .semibold))
+            .foregroundStyle(.secondary)
+            .accessibilityAddTraits(.isHeader)
+            .padding(.leading, 11)
+            .padding(.top, 21)
+            .padding(.bottom, 7)
+    }
+
+    private func navigationButton(_ destination: Pane, symbol: String) -> some View {
+        let selected = destination == pane
+        return Button {
+            pane = destination
+        } label: {
+            HStack(spacing: 9) {
+                Image(systemName: symbol)
+                    .font(.system(size: 15, weight: .medium))
+                    .foregroundStyle(selected ? Ink.use : Ink.muted)
+                    .frame(width: 21)
+                    .accessibilityHidden(true)
+                Text(destination.title)
+                    .fontWeight(selected ? .semibold : .regular)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            .padding(.horizontal, 10)
+            .padding(.vertical, 5)
+            .frame(maxWidth: .infinity, minHeight: 35, alignment: .leading)
+            .background(Ink.use.opacity(selected ? 0.14 : 0), in: RoundedRectangle(cornerRadius: 9))
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
+        .accessibilityAddTraits(selected ? .isSelected : [])
+        .padding(.bottom, 3)
+    }
+
     private var general: some View {
-        Section(String(localized: "일반", bundle: .wattMac)) {
-            Toggle(String(localized: "로그인 시 자동 실행", bundle: .wattMac), isOn: $settings.launchAtLogin)
+        VStack(spacing: 0) {
+            Toggle(isOn: $settings.launchAtLogin) {
+                Text(String(localized: "로그인 시 자동 실행", bundle: .wattMac))
+                    .frame(maxWidth: .infinity, alignment: .leading)
+            }
+            .toggleStyle(.switch)
+            .frame(minHeight: 42)
             if settings.requiresApproval {
-                LabeledContent(String(localized: "자동 실행하려면 로그인 항목에서 허용하세요.", bundle: .wattMac)) {
+                Divider()
+                VStack(alignment: .leading, spacing: 8) {
+                    Text(String(localized: "자동 실행하려면 로그인 항목에서 허용하세요.", bundle: .wattMac))
+                        .foregroundStyle(Ink.muted)
+                        .fixedSize(horizontal: false, vertical: true)
                     Button(String(localized: "로그인 항목 열기…", bundle: .wattMac), action: settings.openLoginItems)
                 }
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .padding(.vertical, 12)
             }
-            Picker(String(localized: "화면 모드", bundle: .wattMac), selection: $prefs.appearance) {
+            Divider()
+            let appearance = String(localized: "화면 모드", bundle: .wattMac)
+            Text(appearance)
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .padding(.vertical, 10)
+                .accessibilityHidden(true)
+            Picker(appearance, selection: $prefs.appearance) {
                 Text(String(localized: "시스템 설정", bundle: .wattMac)).tag("system")
                 Text(String(localized: "라이트", bundle: .wattMac)).tag("light")
                 Text(String(localized: "다크", bundle: .wattMac)).tag("dark")
             }
-            Picker(String(localized: "메뉴 막대 갱신 주기", bundle: .wattMac), selection: $prefs.interval) {
-                ForEach(Preferences.intervals, id: \.self) { seconds in
-                    Text(String(localized: "\(Int(seconds))초", bundle: .wattMac)).tag(seconds)
-                }
-            }
-        }
-    }
-
-    private var menuBar: some View {
-        Section {
-            let preview = MenuDisplay(items: prefs.menuItems, styles: prefs.menuStyles, reading: model.reading)
-            LabeledContent(String(localized: "미리 보기", bundle: .wattMac)) {
-                Image(nsImage: preview.image)
-                    .renderingMode(.template)
-                    .resizable()
-                    .scaledToFit()
-                    .frame(maxHeight: 18)
-                    .accessibilityLabel(preview.labels.joined(separator: ", "))
-            }
-            ForEach(settings.orderedMetrics) { metric in
-                metricRow(metric)
-            }
-        } header: {
-            Text(String(localized: "메뉴 막대", bundle: .wattMac))
-        } footer: {
-            Text(String(
-                localized: "체크한 항목이 위에서부터 왼쪽 순서로 표시됩니다. 화살표로 순서를 바꿀 수 있습니다.",
-                bundle: .wattMac
-            ))
-        }
-    }
-
-    private func metricRow(_ metric: MenuMetric) -> some View {
-        let index = prefs.menuItems.firstIndex(of: metric)
-        return HStack(spacing: 12) {
-            Toggle(
-                isOn: Binding(
-                    get: { prefs.menuItems.contains(metric) },
-                    set: { settings.setMetric(metric, enabled: $0) }
-                )
-            ) {
-                Text(metric.title)
-                    .fixedSize(horizontal: false, vertical: true)
-            }
-            .toggleStyle(.checkbox)
-            .disabled(index != nil && prefs.menuItems.count == 1)
-            Spacer()
-            Picker(
-                String(localized: "\(metric.title) 표시 방식", bundle: .wattMac),
-                selection: Binding(
-                    get: { prefs.menuStyles[metric] ?? .symbolAndValue },
-                    set: { prefs.menuStyles[metric] = $0 }
-                )
-            ) {
-                ForEach(metric.styles, id: \.self) { style in
-                    Text(style.title).tag(style)
-                }
-            }
+            .pickerStyle(.segmented)
             .labelsHidden()
-            .fixedSize()
-            if let index {
-                ControlGroup {
-                    Button(String(localized: "위로", bundle: .wattMac), systemImage: "chevron.up") {
-                        settings.moveMetric(at: index, to: index - 1)
-                    }
-                    .disabled(index == 0)
-                    .help(String(localized: "\(metric.title) 위로 이동", bundle: .wattMac))
-                    Button(String(localized: "아래로", bundle: .wattMac), systemImage: "chevron.down") {
-                        settings.moveMetric(at: index, to: index + 1)
-                    }
-                    .disabled(index == prefs.menuItems.count - 1)
-                    .help(String(localized: "\(metric.title) 아래로 이동", bundle: .wattMac))
-                }
-                .labelStyle(.iconOnly)
-                .controlSize(.small)
-                .fixedSize()
-            }
+            .padding(.bottom, 14)
         }
+        .settingsGroup()
     }
 
     private var history: some View {
-        Section {
-            Picker(String(localized: "보관 기간", bundle: .wattMac), selection: $prefs.retentionDays) {
-                ForEach(Preferences.retentionOptions, id: \.self) { days in
-                    Text(String(localized: "\(days)일", bundle: .wattMac)).tag(days)
-                }
-            }
-            .onChange(of: prefs.retentionDays) { model.retentionChanged() }
+        VStack(spacing: 0) {
+            let retention = String(localized: "보관 기간", bundle: .wattMac)
             HStack {
-                Button(
-                    String(localized: "CSV로 내보내기…", bundle: .wattMac),
-                    systemImage: "square.and.arrow.up",
-                    action: settings.export
-                )
+                Text(retention).accessibilityHidden(true)
                 Spacer()
-                Button(String(localized: "기록 모두 삭제…", bundle: .wattMac), role: .destructive) {
-                    confirmClear = true
-                }
-                .confirmationDialog(
-                    String(localized: "전력 사용 기록을 모두 삭제할까요?", bundle: .wattMac),
-                    isPresented: $confirmClear,
-                    titleVisibility: .visible
-                ) {
-                    Button(String(localized: "모두 삭제", bundle: .wattMac), role: .destructive) {
-                        model.clearHistory()
+                Picker(retention, selection: $prefs.retentionDays) {
+                    ForEach(Preferences.retentionOptions, id: \.self) { days in
+                        Text(String(localized: "\(days)일", bundle: .wattMac)).tag(days)
                     }
-                    Button(String(localized: "취소", bundle: .wattMac), role: .cancel) {}
-                } message: {
-                    Text(String(
-                        localized: "이 Mac에 저장된 기록이 모두 삭제됩니다. 이 작업은 되돌릴 수 없습니다.",
-                        bundle: .wattMac
-                    ))
                 }
+                .labelsHidden()
+                .fixedSize()
+                .onChange(of: prefs.retentionDays) { model.retentionChanged() }
             }
-        } header: {
-            Text(String(localized: "전력 사용 기록", bundle: .wattMac))
-        } footer: {
+            .frame(minHeight: 42)
             Text(String(
                 localized: "기록은 이 Mac에만 저장됩니다. 보관 기간을 줄이면 기간이 지난 기록은 바로 삭제됩니다.",
                 bundle: .wattMac
             ))
+            .font(Typography.annotation)
+            .foregroundStyle(Ink.muted)
+            .fixedSize(horizontal: false, vertical: true)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .padding(.bottom, 12)
+            Divider()
+            historyActions
+                .padding(.vertical, 12)
         }
+        .settingsGroup()
+    }
+
+    private var historyActions: some View {
+        HStack {
+            Button(
+                String(localized: "CSV로 내보내기…", bundle: .wattMac),
+                systemImage: "square.and.arrow.up",
+                action: settings.export
+            )
+            Spacer()
+            Button(String(localized: "기록 모두 삭제…", bundle: .wattMac), role: .destructive) {
+                confirmClear = true
+            }
+            .foregroundStyle(.red)
+            .confirmationDialog(
+                String(localized: "전력 사용 기록을 모두 삭제할까요?", bundle: .wattMac),
+                isPresented: $confirmClear,
+                titleVisibility: .visible
+            ) {
+                Button(String(localized: "모두 삭제", bundle: .wattMac), role: .destructive) {
+                    model.clearHistory()
+                }
+                Button(String(localized: "취소", bundle: .wattMac), role: .cancel) {}
+            } message: {
+                Text(String(
+                    localized: "이 Mac에 저장된 기록이 모두 삭제됩니다. 이 작업은 되돌릴 수 없습니다.",
+                    bundle: .wattMac
+                ))
+            }
+        }
+    }
+}
+
+private struct SidebarMaterial: NSViewRepresentable {
+    func makeNSView(context _: Context) -> NSVisualEffectView {
+        let view = NSVisualEffectView()
+        view.material = .sidebar
+        view.blendingMode = .behindWindow
+        return view
+    }
+
+    func updateNSView(_: NSVisualEffectView, context _: Context) {}
+}
+
+extension View {
+    func settingsGroup() -> some View {
+        let shape = RoundedRectangle(cornerRadius: 12)
+        return padding(.horizontal, 14)
+            .background(Ink.panel, in: shape)
+            .overlay(shape.strokeBorder(Ink.rule, lineWidth: 0.75))
     }
 }

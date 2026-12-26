@@ -139,6 +139,52 @@
         }
       }
     },
+    "%@ 제거" : {
+      "comment" : "MenuBarSettings.swift — 손쉬운 사용 레이블입니다. 변수는 메뉴 막대 항목명입니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ 제거"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remove %@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@を取り除く"
+          }
+        }
+      }
+    },
+    "%@ 추가" : {
+      "comment" : "MenuBarSettings.swift — 손쉬운 사용 레이블입니다. 변수는 메뉴 막대 항목명입니다.",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ 추가"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add %@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@を追加"
+          }
+        }
+      }
+    },
     "%@ 표시 방식" : {
       "comment" : "SettingsView.swift — 메뉴 막대 항목별 표시 방식 선택기입니다. 변수는 항목명입니다.",
       "localizations" : {
@@ -806,25 +852,25 @@
         }
       }
     },
-    "‘지금 완전히 충전’ 버튼 표시" : {
-      "comment" : "SettingsView.swift — 팝오버에 버튼을 표시할지 정하는 설정입니다. 충전을 시작하지 않습니다.",
+    "‘지금 완전히 충전’ 버튼" : {
+      "comment" : "PopoverSettings.swift — 팝오버에 버튼을 표시할지 정하는 설정입니다. 충전을 시작하지 않습니다.",
       "localizations" : {
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "‘지금 완전히 충전’ 버튼 표시"
+            "value" : "‘지금 완전히 충전’ 버튼"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Show the “Charge to Full Now” button"
+            "value" : "“Charge to Full Now” button"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "「今すぐフル充電」ボタンを表示"
+            "value" : "「今すぐフル充電」ボタン"
           }
         }
       }
@@ -871,6 +917,29 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "概要"
+          }
+        }
+      }
+    },
+    "갱신 주기" : {
+      "comment" : "MenuBarSettings.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "갱신 주기"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Update Interval"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "更新間隔"
           }
         }
       }
@@ -1404,6 +1473,29 @@
         }
       }
     },
+    "드래그해서 순서를 바꾸세요." : {
+      "comment" : "MenuBarSettings.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "드래그해서 순서를 바꾸세요."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Drag to reorder."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ドラッグして並べ替えます。"
+          }
+        }
+      }
+    },
     "라이트" : {
       "comment" : "SettingsView.swift",
       "localizations" : {
@@ -1588,25 +1680,48 @@
         }
       }
     },
-    "메뉴 막대 갱신 주기" : {
-      "comment" : "SettingsView.swift",
+    "메뉴 막대에 최소 한 항목은 표시해야 합니다." : {
+      "comment" : "MenuBarSettings.swift",
       "localizations" : {
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "메뉴 막대 갱신 주기"
+            "value" : "메뉴 막대에 최소 한 항목은 표시해야 합니다."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Menu Bar Update Interval"
+            "value" : "At least one item must be visible in the menu bar."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "メニューバーの更新間隔"
+            "value" : "メニューバーには少なくとも1項目を表示する必要があります。"
+          }
+        }
+      }
+    },
+    "메뉴 막대에서 WattMac을 클릭했을 때 보이는 항목을 선택하세요." : {
+      "comment" : "PopoverSettings.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "메뉴 막대에서 WattMac을 클릭했을 때 보이는 항목을 선택하세요."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose what appears when you click WattMac in the menu bar."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "メニューバーのWattMacをクリックしたときに表示する項目を選んでください。"
           }
         }
       }
@@ -2577,6 +2692,29 @@
         }
       }
     },
+    "앱 관리" : {
+      "comment" : "SettingsView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "앱 관리"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App Management"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アプリの管理"
+          }
+        }
+      }
+    },
     "앱별 CPU 사용률" : {
       "comment" : "DetailsView.swift",
       "localizations" : {
@@ -3451,6 +3589,29 @@
         }
       }
     },
+    "전력 및 배터리 정보" : {
+      "comment" : "PopoverSettings.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "전력 및 배터리 정보"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Power and Battery Details"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "電力とバッテリーの情報"
+          }
+        }
+      }
+    },
     "전력 사용 기록" : {
       "comment" : "SettingsView.swift",
       "localizations" : {
@@ -3463,7 +3624,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Power Usage History"
+            "value" : "Power History"
           }
         },
         "ja" : {
@@ -3658,6 +3819,29 @@
         }
       }
     },
+    "전원 및 충전" : {
+      "comment" : "PopoverSettings.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "전원 및 충전"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Power and Charging"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "電源と充電"
+          }
+        }
+      }
+    },
     "전원 상태 확인 불가" : {
       "comment" : "ReadingStatus.swift",
       "localizations" : {
@@ -3842,29 +4026,6 @@
         }
       }
     },
-    "체크한 항목이 위에서부터 왼쪽 순서로 표시됩니다. 화살표로 순서를 바꿀 수 있습니다." : {
-      "comment" : "SettingsView.swift",
-      "localizations" : {
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "체크한 항목이 위에서부터 왼쪽 순서로 표시됩니다. 화살표로 순서를 바꿀 수 있습니다."
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Selected items appear from left to right in the order listed. Use the arrows to change the order."
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "選択した項目は、リストの上から順にメニューバーに左から並びます。矢印で順序を変更できます。"
-          }
-        }
-      }
-    },
     "최근 15분 소비 전력 그래프" : {
       "comment" : "SettingsView.swift",
       "localizations" : {
@@ -3999,6 +4160,52 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "最大出力 %@"
+          }
+        }
+      }
+    },
+    "추가" : {
+      "comment" : "MenuBarSettings.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "추가"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "追加"
+          }
+        }
+      }
+    },
+    "추가할 수 있는 항목" : {
+      "comment" : "MenuBarSettings.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "추가할 수 있는 항목"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Available Items"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "追加できる項目"
           }
         }
       }
@@ -4371,25 +4578,25 @@
         }
       }
     },
-    "팝오버" : {
+    "클릭 시 표시" : {
       "comment" : "SettingsView.swift",
       "localizations" : {
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "팝오버"
+            "value" : "클릭 시 표시"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Popover"
+            "value" : "On Click"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ポップオーバー"
+            "value" : "クリック時の表示"
           }
         }
       }
@@ -4436,6 +4643,29 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "平均消費電力"
+          }
+        }
+      }
+    },
+    "표시 중" : {
+      "comment" : "MenuBarSettings.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "표시 중"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In Menu Bar"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "表示中の項目"
           }
         }
       }
@@ -4505,6 +4735,29 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "内蔵画面"
+          }
+        }
+      }
+    },
+    "화면 구성" : {
+      "comment" : "SettingsView.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "화면 구성"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Layout"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "レイアウト"
           }
         }
       }

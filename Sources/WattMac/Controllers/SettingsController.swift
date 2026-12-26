@@ -44,20 +44,27 @@ final class SettingsController: ObservableObject {
         SMAppService.openSystemSettingsLoginItems()
     }
 
-    var orderedMetrics: [MenuMetric] {
-        prefs.menuItems + MenuMetric.allCases.filter { !prefs.menuItems.contains($0) }
+    var availableMetrics: [MenuMetric] {
+        MenuMetric.allCases.filter { !prefs.menuItems.contains($0) }
     }
 
     func setMetric(_ metric: MenuMetric, enabled: Bool) {
         if enabled {
+            guard !prefs.menuItems.contains(metric) else { return }
             prefs.menuItems.append(metric)
         } else {
-            prefs.menuItems.removeAll { $0 == metric }
+            guard prefs.menuItems.count > 1, let index = prefs.menuItems.firstIndex(of: metric) else { return }
+            prefs.menuItems.remove(at: index)
         }
     }
 
-    func moveMetric(at index: Int, to destination: Int) {
-        prefs.menuItems.swapAt(index, destination)
+    func moveMetric(_ metric: MenuMetric, to destination: Int) {
+        var items = prefs.menuItems
+        guard items.indices.contains(destination), let source = items.firstIndex(of: metric),
+              source != destination else { return }
+        items.remove(at: source)
+        items.insert(metric, at: destination)
+        prefs.menuItems = items
     }
 
     func export() {

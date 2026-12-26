@@ -42,7 +42,8 @@ final class MonitorTests: XCTestCase {
         let preferences = Preferences(defaults: defaults)
         XCTAssertEqual(preferences.menuItems, [.system, .percent])
         preferences.menuStyles = [.system: .value, .percent: .inside]
-        preferences.menuItems.swapAt(0, 1)
+        let settings = SettingsController(model: MonitorController(prefs: preferences), prefs: preferences)
+        settings.moveMetric(.percent, to: 0)
         let restored = Preferences(defaults: defaults)
         XCTAssertEqual(restored.menuItems, [.percent, .system])
         XCTAssertEqual(restored.menuStyles, [.percent: .inside, .system: .value])
@@ -52,6 +53,52 @@ final class MonitorTests: XCTestCase {
         let percent = String(localized: "배터리 잔량", bundle: .wattMac)
         let system = String(localized: "Mac 소비 전력", bundle: .wattMac)
         XCTAssertEqual(display.labels, ["\(percent) \(81.formatted())%", "\(system) \(watts(15.5))"])
+    }
+
+    @MainActor
+    func testMenuMovesShiftInterveningRowsAndIgnoreStaleDestinations() throws {
+        let suite = UUID().uuidString
+        let defaults = try XCTUnwrap(UserDefaults(suiteName: suite))
+        defer { defaults.removePersistentDomain(forName: suite) }
+        let prefs = Preferences(defaults: defaults)
+        let settings = SettingsController(model: MonitorController(prefs: prefs), prefs: prefs)
+        prefs.menuItems = [.system, .input, .battery, .percent]
+
+        settings.moveMetric(.system, to: 3)
+        XCTAssertEqual(prefs.menuItems, [.input, .battery, .percent, .system])
+        settings.moveMetric(.percent, to: 0)
+        XCTAssertEqual(prefs.menuItems, [.percent, .input, .battery, .system])
+
+        settings.moveMetric(.temperature, to: 1)
+        settings.moveMetric(.input, to: -1)
+        settings.moveMetric(.battery, to: 4)
+        settings.moveMetric(.system, to: 3)
+        XCTAssertEqual(Preferences(defaults: defaults).menuItems, [.percent, .input, .battery, .system])
+    }
+
+    @MainActor
+    func testMenuSelectionRejectsDuplicatesAndKeepsLastMetric() throws {
+        let suite = UUID().uuidString
+        let defaults = try XCTUnwrap(UserDefaults(suiteName: suite))
+        defer { defaults.removePersistentDomain(forName: suite) }
+        let prefs = Preferences(defaults: defaults)
+        let settings = SettingsController(model: MonitorController(prefs: prefs), prefs: prefs)
+        prefs.menuItems = [.percent]
+        prefs.menuStyles = [.percent: .inside]
+
+        settings.setMetric(.percent, enabled: false)
+        XCTAssertEqual(prefs.menuItems, [.percent])
+        settings.setMetric(.input, enabled: true)
+        settings.setMetric(.input, enabled: true)
+        XCTAssertEqual(prefs.menuItems, [.percent, .input])
+        XCTAssertEqual(settings.availableMetrics, [.system, .battery, .temperature])
+        settings.setMetric(.percent, enabled: false)
+        XCTAssertEqual(prefs.menuItems, [.input])
+        XCTAssertTrue(settings.availableMetrics.contains(.percent))
+        settings.setMetric(.percent, enabled: true)
+        let restored = Preferences(defaults: defaults)
+        XCTAssertEqual(restored.menuItems, [.input, .percent])
+        XCTAssertEqual(restored.menuStyles[.percent], .inside)
     }
 
     @MainActor
