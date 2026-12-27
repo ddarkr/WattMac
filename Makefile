@@ -16,6 +16,9 @@ app:
 		--minimum-deployment-target 14.0 --app-icon $(basename $(notdir $(icon))) \
 		--output-partial-info-plist .build/WattMac-icon.plist --errors --warnings --output-format human-readable-text
 	/usr/libexec/PlistBuddy -c "Merge .build/WattMac-icon.plist" $(contents)/Info.plist
+	if [ -n "$$WATTMAC_UPDATE_PUBLIC_KEY" ]; then \
+		plutil -insert WattMacUpdatePublicKey -string "$$WATTMAC_UPDATE_PUBLIC_KEY" $(contents)/Info.plist; \
+	fi
 	bin="$$(swift build -c release --show-bin-path)" && \
 		install -m 755 "$$bin/WattMac" $(contents)/MacOS/WattMac
 	codesign --force --options runtime --sign "$$SIGN_IDENTITY" dist/WattMac.app
