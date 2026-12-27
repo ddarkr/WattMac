@@ -4,9 +4,13 @@ import AppKit
 @MainActor
 enum WattMacApp {
     static func main() {
-        if CommandLine.arguments.dropFirst().first == "--power-mode-daemon" {
+        switch CommandLine.arguments.dropFirst().first {
+        case "--power-mode-daemon":
             PowerModeDaemon.run()
-        } else {
+        case UpdateRelaunch.argument:
+            UpdateRelaunch.run()
+        default:
+            guard UpdateRelaunch.claimInstance() else { return }
             let app = NSApplication.shared
             app.setActivationPolicy(.accessory)
             let delegate = AppDelegate()

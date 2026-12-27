@@ -40,7 +40,9 @@ struct SettingsView: View {
                     switch pane {
                     case .menuBar: MenuBarSettings(model: model, prefs: prefs, settings: settings)
                     case .popover: PopoverSettings(prefs: prefs)
-                    case .general: general
+                    case .general:
+                        general
+                        UpdateSettings()
                     case .history: history
                     }
                 }

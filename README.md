@@ -37,6 +37,12 @@ WattMac follows your Mac’s preferred languages and supports English, Korean, a
 | Charge limit and one-time full charge | Supported Apple silicon MacBook, macOS 26.4+ |
 | Energy mode changes | Supported Mac, app in `/Applications`, administrator approval |
 
+## Updates
+
+If your copy has no update controls, install a release that includes the updater manually from the DMG. In WattMac → **Settings → General**, you can check now or turn off daily checks (on by default). Automatic installation and restart are off by default.
+
+WattMac verifies the signature of each update ZIP from GitHub Releases. It needs write access to the folder containing the app. Gatekeeper may block the new version, and you may need to register the energy mode helper again.
+
 ## Build from source
 
 Requires macOS 14+ and the full Xcode 26+ installation.
@@ -46,12 +52,14 @@ make app
 open dist/WattMac.app
 ```
 
+Local builds without an embedded update public key require manual downloads.
+
 <details>
 <summary>Battery settings and permissions</summary>
 
 Use the slider to set a charge limit. Choose **Charge to Full Now** to charge to 100% once without changing the limit.
 
-Only energy mode changes require administrator approval. Move `WattMac.app` to `/Applications`, open it there and choose **Allow Mode Changes…**. Approve or disable the helper in System Settings → General → Login Items & Extensions.
+To change energy modes, move `WattMac.app` to `/Applications`, open it there and choose **Allow Mode Changes…**. The helper requires administrator approval. You can approve or disable it in System Settings → General → Login Items & Extensions.
 
 Power history stays on your Mac. Shortening the retention period immediately deletes older readings outside the new range.
 

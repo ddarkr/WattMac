@@ -33,6 +33,11 @@ WattMac은 Swift 6, SwiftUI, AppKit으로 만든 macOS 14 이상용 메뉴 막�
 - [영문 README](README.md)와 [한국어 README](README.ko.md)는 같은 내용을 짧게 쓴다. 로고와 실제 화면을 앞에 두고, 예시 그래프 안내나 언어 로드맵은 넣지 않는다.
 - 이미지는 PNG를 직접 편집하지 않는다. [화면 배치](Docs/Overview.svg)나 [공유 썸네일](Resources/Brand/SocialPreview.svg) 원본을 수정하고 `librsvg`가 설치된 환경에서 `make previews`로 다시 만든다.
 
+## 릴리스
+
+- 릴리스를 만들 때는 직전 공개 버전과 비교해 사용자가 체감할 주요 변경점을 릴리스 노트 첫머리에 반드시 요약한다. GitHub가 자동 생성한 PR 목록이나 설치 안내만으로 대신하지 않는다.
+- 호환성이 달라지거나 업데이트 후 사용자가 해야 할 일이 있으면 요약 바로 아래에 명시한다. 공개 전에는 요약이 실제 배포 내용과 일치하는지 확인한다.
+
 ## 검증
 
 - Swift 스타일은 [.swiftformat](.swiftformat)과 [.swiftlint.yml](.swiftlint.yml)을 따른다. `make lint`는 검사만 하고 `make format`은 패키지와 소스, 테스트 전체를 수정한다.
