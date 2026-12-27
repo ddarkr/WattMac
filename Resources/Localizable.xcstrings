@@ -622,6 +622,29 @@
         }
       }
     },
+    "GitHub에서 직접 다운로드" : {
+      "comment" : "UpdateSettings.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitHub에서 직접 다운로드"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Download Manually from GitHub"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitHubから手動でダウンロード"
+          }
+        }
+      }
+    },
     "Mac 소비 전력" : {
       "comment" : "DetailsView.swift, FlowMetric.swift, PopoverView.swift, Preferences.swift — Mac 자체가 사용하는 전력(W)입니다. 어댑터에서 받는 전력과 구별합니다.",
       "localizations" : {
@@ -756,6 +779,29 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "SoCの一部"
+          }
+        }
+      }
+    },
+    "WattMac %@ 업데이트 가능" : {
+      "comment" : "UpdateSettings.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "WattMac %@ 업데이트 가능"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "WattMac %@ Available"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "WattMac %@にアップデートできます"
           }
         }
       }
@@ -1634,6 +1680,29 @@
         }
       }
     },
+    "릴리스 노트 전체 보기" : {
+      "comment" : "UpdateSettings.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "릴리스 노트 전체 보기"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show Full Release Notes"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "リリースノートをすべて表示"
+          }
+        }
+      }
+    },
     "많은 에너지를 사용하는 앱" : {
       "comment" : "SettingsView.swift",
       "localizations" : {
@@ -1653,6 +1722,29 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "エネルギー消費の大きいアプリ"
+          }
+        }
+      }
+    },
+    "매일 업데이트 확인" : {
+      "comment" : "UpdateSettings.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "매일 업데이트 확인"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Check for updates daily"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "毎日アップデートを確認"
           }
         }
       }
@@ -2439,6 +2531,29 @@
         }
       }
     },
+    "설치 후 WattMac 다시 시작" : {
+      "comment" : "UpdateSettings.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "설치 후 WattMac 다시 시작"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Install and Restart WattMac"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "インストールしてWattMacを再起動"
+          }
+        }
+      }
+    },
     "소비 전력 구성" : {
       "comment" : "HorizontalFlow.swift, OverviewView.swift",
       "localizations" : {
@@ -2918,6 +3033,213 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "アダプタと電力供給"
+          }
+        }
+      }
+    },
+    "업데이트" : {
+      "comment" : "UpdateSettings.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "업데이트"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Updates"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アップデート"
+          }
+        }
+      }
+    },
+    "업데이트 다운로드 중…" : {
+      "comment" : "UpdateSettings.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "업데이트 다운로드 중…"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Downloading the update…"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アップデートをダウンロード中…"
+          }
+        }
+      }
+    },
+    "업데이트 설치 중…" : {
+      "comment" : "UpdateSettings.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "업데이트 설치 중…"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Installing the update…"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アップデートをインストール中…"
+          }
+        }
+      }
+    },
+    "업데이트 자동 설치 후 WattMac 다시 시작" : {
+      "comment" : "UpdateSettings.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "업데이트 자동 설치 후 WattMac 다시 시작"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatically install updates and restart WattMac"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アップデートを自動でインストールしてWattMacを再起動"
+          }
+        }
+      }
+    },
+    "업데이트 확인" : {
+      "comment" : "UpdateSettings.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "업데이트 확인"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Check for Updates"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アップデートを確認"
+          }
+        }
+      }
+    },
+    "업데이트 확인 중…" : {
+      "comment" : "UpdateSettings.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "업데이트 확인 중…"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Checking for updates…"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アップデートを確認中…"
+          }
+        }
+      }
+    },
+    "업데이트를 설치하지 못했습니다." : {
+      "comment" : "UpdateSettings.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "업데이트를 설치하지 못했습니다."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t install the update."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アップデートをインストールできませんでした。"
+          }
+        }
+      }
+    },
+    "업데이트를 확인하지 못했습니다." : {
+      "comment" : "UpdateSettings.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "업데이트를 확인하지 못했습니다."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t check for updates."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アップデートを確認できませんでした。"
+          }
+        }
+      }
+    },
+    "업데이트에 실패해 이전 버전으로 돌아갔습니다." : {
+      "comment" : "UpdateSettings.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "업데이트에 실패해 이전 버전으로 돌아갔습니다."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The update failed. The previous version was restored."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アップデートに失敗したため、以前のバージョンに戻しました。"
           }
         }
       }
@@ -3934,6 +4256,29 @@
         }
       }
     },
+    "접기" : {
+      "comment" : "UpdateSettings.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "접기"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Collapse"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "折りたたむ"
+          }
+        }
+      }
+    },
     "조회 기간" : {
       "comment" : "DashboardHistory.swift",
       "localizations" : {
@@ -4160,6 +4505,29 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "最大出力 %@"
+          }
+        }
+      }
+    },
+    "최신 버전입니다." : {
+      "comment" : "UpdateSettings.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "최신 버전입니다."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "WattMac is up to date."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "WattMacは最新です。"
           }
         }
       }
@@ -4666,6 +5034,29 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "表示中の項目"
+          }
+        }
+      }
+    },
+    "현재 버전: %@" : {
+      "comment" : "UpdateSettings.swift",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "현재 버전: %@"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Current version: %@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "現在のバージョン: %@"
           }
         }
       }

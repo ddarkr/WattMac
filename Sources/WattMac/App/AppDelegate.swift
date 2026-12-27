@@ -24,6 +24,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
             center.addObserver(self, selector: #selector(powerChanged(_:)), name: name, object: nil)
         }
         model.start()
+        UpdateRelaunch.didLaunch()
+        UpdateController.shared.start()
     }
 
     func applicationWillTerminate(_: Notification) {

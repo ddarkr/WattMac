@@ -14,6 +14,7 @@ struct PopoverView: View {
         VStack(spacing: 0) {
             MonitorHeader(model: model, settings: settings)
                 .padding(.vertical, 13)
+            UpdateNotice()
             ChargeLimitSlider(
                 reading: model.reading,
                 showStatus: prefs.showPowerStatus,
