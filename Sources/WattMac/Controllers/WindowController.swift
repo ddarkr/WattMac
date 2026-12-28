@@ -54,7 +54,6 @@ final class WindowController: NSObject, NSWindowDelegate {
         window.titlebarSeparatorStyle = .none
         if unified {
             window.toolbarStyle = .unified
-            window.toolbar = NSToolbar()
         } else {
             window.isMovableByWindowBackground = true
         }
