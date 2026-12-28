@@ -1,8 +1,26 @@
+import AppKit
 import XCTest
 
 @testable import WattMac
 
 final class MonitorTests: XCTestCase {
+    @MainActor
+    func testInsideBatteryFillTracksPercentage() throws {
+        for percent in [0.0, 58, 100] {
+            let display = MenuDisplay(
+                items: [.percent], styles: [.percent: .inside], reading: Reading(percent: percent)
+            )
+            let data = try XCTUnwrap(display.image.tiffRepresentation)
+            let bitmap = try XCTUnwrap(NSBitmapImageRep(data: data))
+            let scale = bitmap.pixelsWide / Int(display.image.size.width)
+            // Sample above the digits, on either side of the 58% boundary.
+            for x in [14, 17] {
+                let pixel = try XCTUnwrap(bitmap.colorAt(x: x * scale, y: 3 * scale))
+                XCTAssertEqual(pixel.alphaComponent > 0.5, percent == 100 || (percent == 58 && x == 14))
+            }
+        }
+    }
+
     @MainActor
     func testInsidePercentageShowsChargingOnlyForPositiveBatteryPower() throws {
         func image(_ power: Double?) throws -> Data {

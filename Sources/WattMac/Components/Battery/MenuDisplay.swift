@@ -73,10 +73,8 @@ struct MenuDisplay {
         let width = inside ? 30 : max(iconWidth, textX + ceil(size.width))
         return NSImage(size: NSSize(width: width, height: 18), flipped: false) { bounds in
             NSColor.black.set()
-            if inside {
-                battery(width: width, solid: true)
-            } else if icon && metric == .percent {
-                battery(width: iconWidth, percent: percent, charging: charging)
+            if inside || (icon && metric == .percent) {
+                battery(width: inside ? width : iconWidth, inside: inside, percent: percent, charging: charging)
             } else if icon {
                 let symbol = NSImage(systemSymbolName: metric.symbol, accessibilityDescription: nil)
                 if let symbol {
@@ -101,7 +99,8 @@ struct MenuDisplay {
     ) {
         NSGraphicsContext.saveGraphicsState()
         defer { NSGraphicsContext.restoreGraphicsState() }
-        context.setBlendMode(.destinationOut)
+        // Invert the template alpha so glyphs contrast on both sides of the fill.
+        context.setBlendMode(.xor)
         if percent {
             let line = CTLineCreateWithAttributedString(text)
             let ink = CTLineGetBoundsWithOptions(line, .useGlyphPathBounds)
@@ -142,16 +141,15 @@ struct MenuDisplay {
         return path
     }
 
-    private static func battery(width: CGFloat, solid: Bool = false, percent: Double? = nil, charging: Bool = false) {
-        let body = NSRect(x: 0, y: solid ? 1.5 : 2.5, width: width - 3, height: solid ? 15 : 13)
+    private static func battery(width: CGFloat, inside: Bool, percent: Double?, charging: Bool) {
+        let body = NSRect(x: 0, y: inside ? 1.5 : 2.5, width: width - 3, height: inside ? 15 : 13)
         let shell = NSBezierPath(roundedRect: body, xRadius: 4.5, yRadius: 4.5)
         let terminal = NSBezierPath()
         terminal.appendArc(withCenter: NSPoint(x: width - 2, y: 9), radius: 2, startAngle: -90, endAngle: 90)
         NSColor.black.withAlphaComponent(0.6).setFill()
         terminal.fill()
-        NSColor.black.withAlphaComponent(solid ? 1 : 0.32).setFill()
+        NSColor.black.withAlphaComponent(inside ? 0.2 : 0.32).setFill()
         shell.fill()
-        guard !solid else { return }
 
         NSColor.black.setFill()
         if let percent {
@@ -161,11 +159,11 @@ struct MenuDisplay {
             fill.size.width *= min(100, max(0, percent)) / 100
             fill.fill()
             NSGraphicsContext.restoreGraphicsState()
-        } else if !charging {
+        } else if !inside, !charging {
             NSBezierPath(roundedRect: NSRect(x: body.midX - 3, y: 8, width: 6, height: 2),
                          xRadius: 1, yRadius: 1).fill()
         }
-        if charging {
+        if !inside, charging {
             let bolt = bolt(center: body.midX, height: 15)
             NSGraphicsContext.saveGraphicsState()
             NSGraphicsContext.current?.cgContext.setBlendMode(.clear)
